@@ -891,3 +891,10 @@ button, input, select { font: inherit; color: inherit; }
   .reveal [data-reveal] { opacity: 1; transform: none; }
   .btn:hover, .tile:hover, .offer:hover { transform: none; }
 }
+
+/* Switcher side effect (002 req 12): its rule pads the last body child of each tag.
+   Keep that clearance on the footer only; restore everything else. */
+body > .skip-link:not(#pv-none) { padding-bottom: .75rem; }
+body > .preview-bar:not(#pv-none) { padding-bottom: .55rem; }
+body > .site-header:not(#pv-none),
+body > main:not(#pv-none) { padding-bottom: 0; }

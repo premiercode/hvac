@@ -1104,3 +1104,10 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
   .js .coupon__stamp.reveal-stamp.is-armed { transform: rotate(-6deg); }
   .js .bar-grow.is-armed { transform: none; }
 }
+
+/* Switcher side effect (002 req 12): its rule pads the last body child of each tag.
+   Keep that clearance on the footer only; restore everything else. */
+body > .skip-link:not(#pv-none) { padding-bottom: .75rem; }
+body > .preview-bar:not(#pv-none) { padding-bottom: 0; }
+body > .site-header:not(#pv-none),
+body > main:not(#pv-none) { padding-bottom: 0; }

@@ -115,8 +115,8 @@
           </ul>
         </div>
 
-        <figure class="dial-wrap" aria-hidden="true">
-          <div class="dial">
+        <figure class="dial-wrap">
+          <div class="dial" aria-hidden="true">
             <div class="dial__glow"></div>
             <svg class="dial__svg" viewBox="0 0 400 400" focusable="false">
               <defs>
@@ -573,21 +573,21 @@
           <!-- reCAPTCHA v3 placeholder: load https://www.google.com/recaptcha/api.js?render=SITE_KEY and add the token before submit at launch -->
           <form class="form" action="#" method="post" id="book-form" novalidate>
             <div class="field">
-              <label for="f-name">Name</label>
+              <label for="f-name">Name <span class="field__req">(required)</span></label>
               <input id="f-name" name="name" type="text" autocomplete="name" required>
             </div>
             <div class="field-row">
               <div class="field">
-                <label for="f-phone">Phone</label>
+                <label for="f-phone">Phone <span class="field__req">(required)</span></label>
                 <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
               </div>
               <div class="field">
-                <label for="f-email">Email</label>
+                <label for="f-email">Email <span class="field__req">(required)</span></label>
                 <input id="f-email" name="email" type="email" autocomplete="email" required>
               </div>
             </div>
             <div class="field">
-              <label for="f-address">Service address</label>
+              <label for="f-address">Service address <span class="field__req">(required)</span></label>
               <input id="f-address" name="address" type="text" autocomplete="street-address" required>
             </div>
 

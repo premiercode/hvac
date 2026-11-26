@@ -118,7 +118,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .u-glacier { color: var(--glacier); }
 .u-frost {
-  background: linear-gradient(100deg, var(--glacier-2) 0%, #33a9e0 55%, var(--glacier) 100%);
+  background: linear-gradient(100deg, var(--glacier-2) 0%, var(--glacier) 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .source { font-size: .75rem; color: var(--ink-500); margin-top: .75rem; letter-spacing: .01em; }
@@ -414,7 +414,7 @@ button, input, select { font: inherit; color: inherit; }
   color: var(--on-dark-muted);
   opacity: calc(var(--heat) * var(--heat));
 }
-.hero__cue-line { width: 1px; height: 2.5rem; background: linear-gradient(var(--frost), transparent); animation: cue 2s var(--ease-out) infinite; transform-origin: top; }
+.hero__cue-line { width: 1px; height: 2.5rem; background: linear-gradient(var(--frost), transparent); animation: cue 2s var(--ease-out) 2; transform-origin: top; }
 @keyframes cue { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
 
 @media (min-width: 960px) {
@@ -904,7 +904,7 @@ button, input, select { font: inherit; color: inherit; }
 .hp { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
 
 .form__note { font-size: .85rem; color: var(--ink-500); text-align: center; margin-top: -.25rem; }
-.form__status:empty { display: none; }
+.form__status:empty { padding: 0; border: 0; background: none; }
 .form__status {
   padding: .9rem 1rem; border-radius: var(--radius-sm);
   background: var(--ice-100); border: 1px solid var(--ice-300); color: var(--ink-900);
@@ -974,3 +974,8 @@ body > .skip-link:not(#pv-none) { padding-bottom: .75rem; }
 body > .preview-bar:not(#pv-none) { padding-bottom: .55rem; }
 body > .site-header:not(#pv-none),
 body > main:not(#pv-none) { padding-bottom: 0; }
+
+/* Accessibility audit fixes (003 req 5) */
+.switch__thumb { border: 1.5px solid #4f6577; }
+.field__req { font-weight: 500; color: var(--ink-500); }
+.skip-link { --focus: var(--frost); }

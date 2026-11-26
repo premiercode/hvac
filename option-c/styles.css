@@ -46,6 +46,7 @@ figure { margin: 0; }
 
 .skip { position: absolute; left: 1rem; top: -4rem; z-index: 100; background: var(--ink); color: var(--paper); padding: .75rem 1rem; }
 .skip:focus { top: 1rem; }
+.skip:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--terra-text); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Preview bar ---------- */
@@ -133,7 +134,7 @@ figcaption { font-size: .8125rem; color: var(--muted); line-height: 1.5; margin-
   .hero-figure .frame-hero { aspect-ratio: 6 / 5; width: 100%; }
   .hero-figure figcaption { margin-left: auto; text-align: right; }
 }
-@media (min-width: 1140px) { .cta-row { flex-wrap: nowrap; } .cta-row .btn { white-space: nowrap; } }
+@media (min-width: 1140px) { .cta-row .btn { white-space: nowrap; } }
 
 /* ---------- Services ---------- */
 .services { border-top: 1px solid rgba(185, 174, 159, .55); }
@@ -294,7 +295,7 @@ input:focus-visible, select:focus-visible { outline: 2px solid var(--terra-text)
 
 .hp { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
 .form-note { font-size: .8125rem; color: var(--muted); text-align: center; margin-top: -.5rem; }
-.form-status:empty { display: none; }
+.form-status:empty { padding: 0; border: 0; }
 .form-status { background: var(--oat); border-left: 3px solid var(--terra-text); padding: .85rem 1rem; font-weight: 600; }
 
 @media (min-width: 960px) {
@@ -335,3 +336,6 @@ body > .skip:not(#pv-none) { padding-bottom: .75rem; }
 body > .preview-bar:not(#pv-none) { padding-bottom: .55rem; }
 body > .site-header:not(#pv-none),
 body > main:not(#pv-none) { padding-bottom: 0; }
+
+/* Accessibility audit fixes (003 req 5) */
+.req { font-weight: 400; color: var(--muted); }

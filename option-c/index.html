@@ -28,9 +28,15 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top">Kestrel Comfort Air</a>
+      <nav class="header-nav" aria-label="Sections">
+        <a href="#services">Services</a>
+        <a href="#club">Comfort Club</a>
+        <a href="#specials">Specials</a>
+        <a href="#book">Book</a>
+      </nav>
       <div class="header-actions">
         <!-- PLACEHOLDER --><a class="header-phone" href="tel:+18175550165"><span class="hide-sm">(817) 555-0165</span><span class="show-sm">Call</span></a>
-        <a class="btn btn-solid btn-sm" href="#book"><span class="hide-sm">Schedule same-day AC repair</span><span class="show-sm">Book a visit</span></a>
+        <a class="btn btn-solid btn-sm" href="#book"><span class="hide-sm">Schedule same-day AC repair</span><span class="show-sm">Book</span></a>
       </div>
     </div>
   </header>
@@ -41,22 +47,22 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="kicker"><span class="folio">No. 01</span> Heating &amp; air, Arlington</p>
-          <h1 id="hero-title">AC out? <em>Same-day service</em>, comfort restored.</h1>
-          <p class="lede">Heating and air repair, replacement and upkeep for homes around Arlington. Tell us what’s wrong and we’ll get the cool air back, calmly and without guesswork.</p>
-          <ul class="hero-notes">
-            <!-- PLACEHOLDER --><li>Same-day AC repair available <span class="tag">Sample</span></li>
-            <!-- PLACEHOLDER --><li>24/7 emergency line <span class="tag">Sample</span></li>
-          </ul>
+          <h1 id="hero-title">AC out? <em><span class="nowrap">Same-day</span> service</em>, comfort restored.</h1>
+          <p class="lede">Heating and air repair, replacement and upkeep for homes around Arlington. Tell us what’s wrong and we’ll get the cool air back, calmly.</p>
           <div class="cta-row">
             <a class="btn btn-solid" href="#book">Schedule same-day AC repair</a>
             <!-- PLACEHOLDER --><a class="btn btn-line" href="tel:+18175550165">Call (817) 555-0165</a>
           </div>
+          <ul class="hero-notes">
+            <!-- PLACEHOLDER --><li>Same-day AC repair available <span class="tag">Sample</span></li>
+            <!-- PLACEHOLDER --><li>24/7 emergency line <span class="tag">Sample</span></li>
+          </ul>
         </div>
         <figure class="hero-figure">
           <div class="frame frame-hero" data-parallax>
             <img src="../assets/img/living-room-sunlit-sage-01-1600.webp"
                  srcset="../assets/img/living-room-sunlit-sage-01-800.webp 800w, ../assets/img/living-room-sunlit-sage-01-1600.webp 1600w, ../assets/img/living-room-sunlit-sage-01-2400.webp 2400w"
-                 sizes="(min-width: 960px) 58vw, 100vw"
+                 sizes="(min-width: 960px) 50vw, 100vw"
                  width="1600" height="1067" fetchpriority="high"
                  alt="Bright living room with a green velvet sofa, wood chest and sunlit rug">
           </div>
@@ -122,23 +128,12 @@
 
     <!-- Climate pull quote -->
     <section class="climate" aria-labelledby="climate-title">
-      <div class="wrap climate-grid">
-        <figure class="climate-figure reveal">
-          <div class="frame frame-portrait">
-            <img src="../assets/img/heat-sun-orange-02-800.webp"
-                 srcset="../assets/img/heat-sun-orange-02-800.webp 800w, ../assets/img/heat-sun-orange-02-1600.webp 1600w"
-                 sizes="(min-width: 960px) 34vw, 100vw"
-                 width="800" height="600" loading="lazy"
-                 alt="Bright white sun glowing against a hazy orange sky">
-          </div>
-        </figure>
-        <div class="climate-copy">
-          <h2 id="climate-title" class="eyebrow">A note on North Texas summers</h2>
-          <blockquote class="pull">
-            <p>Dallas-Fort Worth averages about <span class="pull-num">20&nbsp;days</span> of 100°F heat a year.</p>
-          </blockquote>
-          <p class="pull-cite">National Weather Service, 1991–2020 normals. Indoors, it should feel like none of them.</p>
-        </div>
+      <div class="wrap climate-inner">
+        <h2 id="climate-title" class="eyebrow">A note on North Texas summers</h2>
+        <blockquote class="pull">
+          <p>Dallas-Fort Worth averages about <span class="pull-num">20&nbsp;days</span> of 100°F heat a year.</p>
+        </blockquote>
+        <p class="pull-cite">National Weather Service, 1991–2020 normals. Indoors, it should feel like none of them.</p>
       </div>
     </section>
 
@@ -232,17 +227,17 @@
           <div class="specials-list">
             <article class="special">
               <p class="tag">Sample offer</p>
-              <!-- PLACEHOLDER --><h3><span class="special-fig">$74</span> AC tune-up <span class="sample-inline">(Sample)</span></h3>
+              <!-- PLACEHOLDER --><h3><span class="special-fig">$74</span> AC tune-up</h3>
               <p>A spring check of the cooling system, before the heat arrives.</p>
             </article>
             <article class="special">
               <p class="tag">Sample offer</p>
-              <!-- PLACEHOLDER --><h3><span class="special-fig">$60 off</span> any repair over $400 <span class="sample-inline">(Sample)</span></h3>
+              <!-- PLACEHOLDER --><h3><span class="special-fig">$60 off</span> any repair over $400</h3>
               <p>Applied to the flat-rate price you approve before work starts.</p>
             </article>
             <article class="special">
               <p class="tag">Sample offer</p>
-              <!-- PLACEHOLDER --><h3><span class="special-fig">Free</span> second opinion on a replacement quote <span class="sample-inline">(Sample)</span></h3>
+              <!-- PLACEHOLDER --><h3><span class="special-fig">Free</span> second opinion on a replacement quote</h3>
               <p>Already have a quote? We’ll take a second look.</p>
             </article>
           </div>
@@ -253,7 +248,7 @@
     <!-- 07 Reviews -->
     <section class="section reviews" aria-labelledby="reviews-title">
       <div class="wrap">
-        <header class="section-head section-head-wide">
+        <header class="section-head section-head-stack">
           <p class="folio-lg" aria-hidden="true">07</p>
           <h2 id="reviews-title">From homes nearby</h2>
         </header>
@@ -261,7 +256,7 @@
           <!-- PLACEHOLDER -->
           <figure class="review">
             <p class="tag">Sample review</p>
-            <blockquote><p>“The house was cool again by dinner. Our technician explained everything before he started.”</p></blockquote>
+            <blockquote><p>“The house was cool again by dinner. Our technician explained everything before starting.”</p></blockquote>
             <figcaption>Sample customer, Mansfield</figcaption>
           </figure>
           <figure class="review">
@@ -278,16 +273,16 @@
       </div>
     </section>
 
-    <!-- Wide image band -->
-    <figure class="band reveal">
+    <!-- Image band -->
+    <figure class="band wrap reveal">
       <div class="band-frame">
-        <img src="../assets/img/house-ranch-backyard-01-1600.webp"
-             srcset="../assets/img/house-ranch-backyard-01-800.webp 800w, ../assets/img/house-ranch-backyard-01-1600.webp 1600w, ../assets/img/house-ranch-backyard-01-2400.webp 2400w"
-             sizes="100vw"
-             width="1600" height="643" loading="lazy"
-             alt="Single-story ranch-style house with a deck and a large backyard lawn">
+        <img src="../assets/img/living-room-cream-03-1600.webp"
+             srcset="../assets/img/living-room-cream-03-800.webp 800w, ../assets/img/living-room-cream-03-1600.webp 1600w, ../assets/img/living-room-cream-03-2400.webp 2400w"
+             sizes="(min-width: 1500px) 1400px, 100vw"
+             width="1600" height="1067" loading="lazy"
+             alt="Bright living room with a cream sofa, armchair and tall windows">
       </div>
-      <figcaption class="wrap"><span class="cap-mark">Fig. 4</span> A single-story home on a quiet afternoon.</figcaption>
+      <figcaption><span class="cap-mark">Fig. 4</span> Tall windows, soft light and a room that stays easy to be in.</figcaption>
     </figure>
 
     <!-- 08 Service area + booking -->

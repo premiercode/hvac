@@ -194,7 +194,7 @@ figcaption { font-size: .8125rem; color: var(--muted); line-height: 1.5; margin-
 .menu-price .tag { font-style: normal; font-family: var(--sans); margin-left: .25rem; vertical-align: .3em; }
 .menu-desc { margin-top: .55rem; color: var(--muted); font-size: .9688rem; max-width: 54ch; }
 .text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 1.5rem; color: var(--terra-text); font-weight: 500; text-underline-offset: .3em; }
-.text-link::after { content: "\2192"; margin-left: .5rem; transition: transform .4s ease; }
+.text-link::after { content: "\2192"; display: inline-block; margin-left: .5rem; transition: transform .4s ease; }
 .text-link:hover::after { transform: translateX(4px); }
 @media (min-width: 960px) {
   .club-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(3rem, 7vw, 8rem); align-items: center; }
@@ -206,9 +206,15 @@ figcaption { font-size: .8125rem; color: var(--muted); line-height: 1.5; margin-
 .financing { background: var(--ink); color: var(--linen); padding-block: clamp(2.5rem, 5vw, 3.75rem); }
 .financing-inner { display: grid; gap: .75rem; align-items: baseline; }
 .financing .folio-sm { color: var(--terra-pale); }
-.financing .eyebrow { color: var(--terra-pale); }
+.financing-title { font-size: clamp(1.75rem, 2.6vw, 2.25rem); line-height: 1.1; color: var(--paper); }
+.financing-body { margin-top: .5rem; }
 .financing-text { font-family: var(--serif); font-size: clamp(1.25rem, 2.2vw, 1.75rem); line-height: 1.4; font-weight: 300; max-width: 52ch; }
-@media (min-width: 960px) { .financing-inner { grid-template-columns: auto auto 1fr; gap: 2rem; } }
+.financing-link { color: var(--terra-pale); margin-top: 1rem; }
+.financing-link:focus-visible { outline-color: var(--terra-pale); }
+@media (min-width: 960px) {
+  .financing-inner { grid-template-columns: auto minmax(0, 3fr) minmax(0, 7fr); gap: 2rem; }
+  .financing-body { margin-top: 0; }
+}
 
 /* ---------- Seasonal specials (menu card) ---------- */
 .specials-card { background: var(--paper); border: 1px solid var(--stone); outline: 1px solid var(--stone); outline-offset: 6px; padding: clamp(1.75rem, 5vw, 4.5rem); max-width: 1120px; margin-inline: auto; margin-block: 7px; }

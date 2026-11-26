@@ -468,10 +468,11 @@ button, input, select { font: inherit; color: inherit; }
   display: flex; align-items: baseline; gap: .5rem;
 }
 .tile__big-pre { font-family: var(--font-mono); font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-500); }
-.tile__fact { margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--ice-200); font-size: .92rem; font-weight: 600; color: var(--ink-900); }
+.tile__fact { margin-top: 0; padding-top: 1.25rem; border-top: 1px solid var(--ice-200); font-size: .92rem; font-weight: 600; color: var(--ink-900); }
 .tile__fact-k { display: block; font-family: var(--font-mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--glacier); margin-bottom: .3rem; }
 .tile:has(.tile__fact) .tile__text { margin-bottom: 1.25rem; }
 .tile--stat .tile__text { margin-top: .5rem; }
+.tile__big--word { font-size: clamp(2.5rem, 3.4vw, 3.25rem); white-space: normal; display: block; line-height: .95; margin-bottom: .25rem; }
 
 .tile--media { padding: 0; }
 .tile--media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }

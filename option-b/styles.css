@@ -538,6 +538,9 @@ button, input, select { font: inherit; }
 .svc--feature::after { display: none; }
 .svc__photo { aspect-ratio: 16 / 10; overflow: hidden; }
 .svc__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 55%; }
+@media (max-width: 699px) {
+  .svc--feature .svc__photo img { object-position: 40% 35%; filter: brightness(1.12); }
+}
 .svc--feature .svc__body { display: flex; flex-direction: column; flex: 1; padding: var(--space-6); border-top: 4px solid var(--red); }
 .svc--feature .svc__title { font-size: 2.1rem; }
 .svc--feature p:not(.cite) { font-size: var(--text-base); }

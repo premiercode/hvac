@@ -2,20 +2,21 @@
 <!--
   Pitch note (Option B, "Hometown service pro"): a bold red-and-navy service-company homepage built for
   conversions, where the phone number and the booking button are always one tap away in the sticky header
-  and every trust point (license, 24/7 line, flat-rate pricing, warranty) is set as a clear typographic seal.
-  Look first at the hero and the seal strip right under it, then scroll to the coupon-style specials and
-  the booking form at the bottom.
+  and the trust points (TDLR license, 24/7 line, warranty) sit in one plain ruled strip under the hero.
+  Look first at the hero and that strip, then scroll to the Comfort Club comparison table, the coupon-style
+  specials and the booking form with the service area split by distance from Arlington.
 -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Kestrel Comfort Air | AC repair and heating service in Arlington, TX (design preview)</title>
-  <meta name="description" content="Design preview for a fictional Arlington, TX heating and air conditioning company. Same-day AC repair, tune-ups, replacements and a comfort club. All details are samples.">
+  <title>Kestrel Comfort Air | AC repair in Arlington, TX (design preview)</title>
+  <meta name="description" content="Design preview for a fictional Arlington, TX heating and air company: same-day AC repair, tune-ups, replacements and the Comfort Club. All details are samples.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23DA1E37'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <link rel="preload" as="image" href="../assets/img/tech-hands-manifold-gauge-02-800.webp" imagesrcset="../assets/img/tech-hands-manifold-gauge-02-800.webp 800w, ../assets/img/tech-hands-manifold-gauge-02-1600.webp 1600w, ../assets/img/tech-hands-manifold-gauge-02-2400.webp 2400w" imagesizes="(min-width: 960px) 560px, 100vw">
 </head>
@@ -64,9 +65,8 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero__grid">
       <div class="hero__copy">
-        <p class="pill pill--onnavy"><span class="pill__dot" aria-hidden="true"></span>Same-day AC repair available <span class="sample">(Sample)</span></p>
-        <h1 id="hero-title" class="hero__title">AC out? <span class="hero__accent">Same-day service</span>, close to home.</h1>
-        <p class="hero__lede">Residential heating and air conditioning repair, replacement and maintenance, based in Arlington, TX.<span class="lede-extra"> Flat-rate pricing: you approve the price before work starts <span class="sample">(Sample)</span>.</span></p>
+        <h1 id="hero-title" class="hero__title">AC out? <span class="hero__accent"><span class="nowrap">Same-day</span> service</span> from Arlington</h1>
+        <p class="hero__lede">Residential heating and air conditioning repair, replacement and maintenance, based in Arlington, TX. Flat-rate pricing: you approve the price before work starts <span class="sample">(Sample)</span>.</p>
         <div class="hero__ctas">
           <a class="btn btn--red btn--lg" href="tel:+18175550165">
             <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
@@ -75,6 +75,7 @@
           <a class="btn btn--outline-light btn--lg" href="#book">Schedule same-day AC repair</a>
         </div>
         <ul class="hero__facts">
+          <li>Same-day AC repair available <span class="sample">(Sample)</span></li>
           <!-- PLACEHOLDER -->
           <li>Scheduled visits Mon–Sat, 7 a.m.–7 p.m. <span class="sample">(Sample)</span></li>
         </ul>
@@ -93,32 +94,24 @@
     </div>
   </section>
 
-  <!-- ============ TRUST SEALS ============ -->
-  <section class="seals" aria-labelledby="seals-title">
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="trust" aria-labelledby="trust-title">
     <div class="container">
-      <h2 id="seals-title" class="visually-hidden">Why homeowners call us (all sample claims)</h2>
-      <ul class="seals__list">
-        <li class="seal reveal-stamp">
-          <span class="seal__mark" aria-hidden="true"><span>TX</span></span>
-          <span class="seal__text">
-            <strong>State licensed and insured</strong>
-            <!-- PLACEHOLDER -->
-            <span>TDLR ACR Contractor License TACLA00000000C <span class="sample">(sample)</span></span>
-          </span>
+      <h2 id="trust-title" class="visually-hidden">License, emergency line and warranty (samples)</h2>
+      <ul class="trust__list">
+        <li class="trust__item">
+          <strong>Licensed and insured <span class="sample">(Sample)</span></strong>
+          <!-- PLACEHOLDER -->
+          <span>TDLR ACR Contractor License TACLA00000000C <span class="sample">(sample)</span></span>
         </li>
-        <li class="seal reveal-stamp">
-          <span class="seal__mark" aria-hidden="true"><span>24/7</span></span>
-          <span class="seal__text">
-            <strong>Emergency line</strong>
-            <span>Call any hour, any day <span class="sample">(Sample)</span></span>
-          </span>
+        <li class="trust__item">
+          <strong>24/7 emergency line <span class="sample">(Sample)</span></strong>
+          <span><a href="tel:+18175550165">(817) 555-0165</a></span>
         </li>
-        <li class="seal reveal-stamp">
-          <span class="seal__mark" aria-hidden="true"><span>$</span></span>
-          <span class="seal__text">
-            <strong>Flat-rate pricing</strong>
-            <span>You approve the price before work starts <span class="sample">(Sample)</span></span>
-          </span>
+        <li class="trust__item">
+          <!-- PLACEHOLDER -->
+          <strong>1-year parts and labor warranty on repairs</strong>
+          <span>See written warranty for details <span class="sample">(Sample)</span></span>
         </li>
       </ul>
     </div>
@@ -128,9 +121,8 @@
   <section class="section services" id="services" aria-labelledby="services-title">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">What we fix and install</p>
-        <h2 id="services-title" class="section-title">Heating and cooling services</h2>
-        <p class="section-lede">Eight services for homes, from a same-day AC repair to a new system. Every job starts with a flat-rate price you approve <span class="sample">(Sample)</span>.</p>
+        <h2 id="services-title" class="section-title">Eight services, from AC repair to smart thermostats</h2>
+        <p class="section-lede">For homes only. Every job starts with a flat-rate price you approve <span class="sample">(Sample)</span>.</p>
       </div>
 
       <ul class="svc-grid">
@@ -143,59 +135,51 @@
                  alt="Technician's hands checking an outdoor unit's coil with an electronic leak detector">
           </div>
           <div class="svc__body">
-            <span class="svc__num" aria-hidden="true">01</span>
             <h3 class="svc__title">AC repair</h3>
             <!-- PLACEHOLDER -->
-            <p>Same-day AC repair available <span class="sample">(Sample)</span>, with a 1-year parts and labor warranty on repairs. See written warranty for details <span class="sample">(Sample)</span>.</p>
+            <p>Same-day AC repair available <span class="sample">(Sample)</span>.</p>
             <p>Have an older R-22 system? EPA doesn't require you to replace it, but R-22 is no longer produced, so service relies on reclaimed supply.</p>
             <p class="cite">Source: EPA</p>
           </div>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">02</span>
           <h3 class="svc__title">AC replacement and new system installation</h3>
           <p>Since 2023, new split-system central ACs installed in Texas must be rated at least 14.3 SEER2 (13.8 SEER2 for 45,000 Btu/h and larger).</p>
           <p class="cite">Source: DOE</p>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">03</span>
           <h3 class="svc__title">Furnace and heating repair</h3>
-          <p>Gas furnaces typically last about 15 to 25 years. We'll tell you plainly whether a repair is worth it.</p>
-          <p class="cite">Source: InterNACHI</p>
+          <p>Gas furnaces typically last about 15 to 25 years. ENERGY STAR suggests considering replacement past 15.</p>
+          <p class="cite">Sources: InterNACHI, ENERGY STAR</p>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">04</span>
           <h3 class="svc__title">Heat pumps and ductless mini-splits</h3>
           <p>An air-source heat pump can deliver up to three times more heat energy than the electricity it uses. Mini-splits suit rooms and homes without ductwork.</p>
           <p class="cite">Sources: ENERGY STAR, DOE</p>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">05</span>
           <h3 class="svc__title">Spring and fall tune-ups</h3>
           <p>ENERGY STAR recommends checking the cooling system in the spring and the heating system in the fall.</p>
           <p class="cite">Source: ENERGY STAR</p>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">06</span>
           <h3 class="svc__title">Ductwork repair and sealing</h3>
           <p>In a typical house, about 20 to 30 percent of the air moving through the ducts is lost to leaks, holes and poor connections.</p>
           <p class="cite">Source: ENERGY STAR</p>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">07</span>
           <h3 class="svc__title">Indoor air quality</h3>
           <p>Filtration, UV and humidity control. EPA suggests a filter rated at least MERV 13 (or as high as your system handles) and indoor humidity below 60 percent.</p>
           <p class="cite">Source: EPA</p>
         </li>
         <li class="svc">
-          <span class="svc__num" aria-hidden="true">08</span>
           <h3 class="svc__title">Smart thermostats</h3>
           <p>ENERGY STAR certified smart thermostats save about 8% on heating and cooling bills on average, roughly $50 a year.</p>
           <p class="cite">Source: ENERGY STAR</p>
         </li>
         <li class="svc svc--cta">
           <h3 class="svc__title">Not sure which one you need?</h3>
-          <p>Call and tell us what the system is doing. We'll take it from there.</p>
+          <p>Call and describe what the system is doing.</p>
           <a class="btn btn--white" href="tel:+18175550165">Call (817) 555-0165</a>
         </li>
       </ul>
@@ -214,8 +198,8 @@
       </figure>
       <div class="heat__copy">
         <h2 id="heat-title" class="heat__title"><span class="heat__num">20</span> <span class="heat__unit">days of 100°F heat</span></h2>
-        <p class="heat__text">That's what Dallas-Fort Worth averages in a year, plus more than 100 days of 90°F or hotter. A working AC isn't a luxury here.</p>
-        <p class="cite cite--light">Source: NWS / NOAA, 1991–2020 normals</p>
+        <p class="heat__text">Dallas-Fort Worth averages about that many a year, plus more than 100 days of 90°F or hotter. The CDC calls air conditioning the strongest protective factor against heat-related illness.</p>
+        <p class="cite cite--light">Sources: NWS / NOAA, 1991–2020 normals; CDC</p>
         <a class="btn btn--red" href="#book">Schedule same-day AC repair</a>
       </div>
     </div>
@@ -225,9 +209,8 @@
   <section class="section rr" id="repair-or-replace" aria-labelledby="rr-title">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">A straight answer</p>
-        <h2 id="rr-title" class="section-title">Repair or replace?</h2>
-        <p class="section-lede">Age is the first clue. Here's the short guide we walk homeowners through.</p>
+        <h2 id="rr-title" class="section-title">Repair or replace? Start with the system's age</h2>
+        <p class="section-lede">ENERGY STAR publishes replacement ages and InterNACHI publishes typical lifespans. Here are both on one scale.</p>
       </div>
 
       <div class="rr__grid">
@@ -288,50 +271,70 @@
   <section class="section club" id="club" aria-labelledby="club-title">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Maintenance plan</p>
         <!-- PLACEHOLDER -->
         <h2 id="club-title" class="section-title">Kestrel Comfort <span class="nowrap">Club <span class="sample sample--badge">Sample</span></span></h2>
-        <p class="section-lede">Per system, billed monthly. Pick the level of care that fits your home.</p>
+        <p class="section-lede">Three levels, priced per system and billed monthly. Each level includes everything in the one before it.</p>
       </div>
 
-      <ul class="tiers">
-        <li class="tier">
-          <h3 class="tier__name">Essential</h3>
-          <!-- PLACEHOLDER -->
-          <p class="tier__price"><span class="tier__amt">$12</span><span class="tier__per">/mo</span> <span class="sample">(Sample)</span></p>
-          <ul class="ticks">
-            <li>Spring AC and fall heating tune-up</li>
-            <li>Priority scheduling</li>
-            <li>10% off repairs</li>
-          </ul>
-          <a class="btn btn--navy-outline" href="#book">Ask about Essential</a>
-        </li>
-        <li class="tier tier--pick">
-          <p class="tier__flag">A good middle ground</p>
-          <h3 class="tier__name">Plus</h3>
-          <!-- PLACEHOLDER -->
-          <p class="tier__price"><span class="tier__amt">$21</span><span class="tier__per">/mo</span> <span class="sample">(Sample)</span></p>
-          <ul class="ticks">
-            <li>Everything in Essential</li>
-            <li>15% off repairs</li>
-            <li>No after-hours fee on the emergency line</li>
-            <li>Filter reminders</li>
-          </ul>
-          <a class="btn btn--red" href="#book">Ask about Plus</a>
-        </li>
-        <li class="tier">
-          <h3 class="tier__name">Total Comfort</h3>
-          <!-- PLACEHOLDER -->
-          <p class="tier__price"><span class="tier__amt">$33</span><span class="tier__per">/mo</span> <span class="sample">(Sample)</span></p>
-          <ul class="ticks">
-            <li>Everything in Plus</li>
-            <li>20% off repairs</li>
-            <li>One filter delivery each season</li>
-            <li>Duct and airflow check every year</li>
-          </ul>
-          <a class="btn btn--navy-outline" href="#book">Ask about Total Comfort</a>
-        </li>
-      </ul>
+      <div class="plan-wrap">
+        <table class="plan">
+          <caption class="visually-hidden">Kestrel Comfort Club levels compared (sample prices)</caption>
+          <colgroup><col class="plan__col-label"><col><col><col></colgroup>
+          <thead>
+            <tr>
+              <td class="plan__corner"></td>
+              <th scope="col"><span class="plan__name">Essential</span> <!-- PLACEHOLDER --><span class="plan__price">$12<span>/mo</span></span> <span class="sample">(Sample)</span></th>
+              <th scope="col"><span class="plan__name">Plus</span> <!-- PLACEHOLDER --><span class="plan__price">$21<span>/mo</span></span> <span class="sample">(Sample)</span></th>
+              <th scope="col"><span class="plan__name">Total Comfort</span> <!-- PLACEHOLDER --><span class="plan__price">$33<span>/mo</span></span> <span class="sample">(Sample)</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Spring AC and fall heating tune-up</th>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Priority scheduling</th>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Discount on repairs</th>
+              <td>10%</td>
+              <td>15%</td>
+              <td>20%</td>
+            </tr>
+            <tr>
+              <th scope="row">No after-hours fee on the emergency line</th>
+              <td class="no"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Filter reminders</th>
+              <td class="no"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">One filter delivery each season</th>
+              <td class="no"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td>
+              <td class="no"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Duct and airflow check every year</th>
+              <td class="no"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td>
+              <td class="no"><span aria-hidden="true">–</span><span class="visually-hidden">Not included</span></td>
+              <td>Yes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="btn btn--red btn--lg plan__cta" href="#book">Ask about the Comfort Club</a>
     </div>
   </section>
 
@@ -351,37 +354,31 @@
   <section class="section specials" id="specials" aria-labelledby="specials-title">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Seasonal specials</p>
-        <h2 id="specials-title" class="section-title">Clip-and-mention offers</h2>
-        <p class="section-lede">Mention the offer when you call or book. All three are sample offers for this design preview.</p>
+        <h2 id="specials-title" class="section-title">Seasonal specials <span class="nowrap"><span class="sample sample--badge">Sample offers</span></span></h2>
+        <p class="section-lede">Mention the offer when you call or book.</p>
       </div>
 
       <ul class="coupons">
         <li class="coupon">
           <span class="coupon__stamp reveal-stamp">Sample offer</span>
-          <span class="coupon__scissors" aria-hidden="true">&#9986;</span>
           <!-- PLACEHOLDER -->
           <p class="coupon__amt">$74</p>
           <h3 class="coupon__title">AC tune-up</h3>
-          <p class="coupon__text">Coils, refrigerant, electrical connections, condensate drain and controls checked, following the ENERGY STAR tune-up checklist.</p>
+          <p class="coupon__text">ENERGY STAR recommends checking the cooling system in the spring.</p>
           <a class="coupon__link" href="#book">Book this tune-up</a>
         </li>
         <li class="coupon">
           <span class="coupon__stamp reveal-stamp">Sample offer</span>
-          <span class="coupon__scissors" aria-hidden="true">&#9986;</span>
           <!-- PLACEHOLDER -->
           <p class="coupon__amt">$60 <span>off</span></p>
           <h3 class="coupon__title">Any repair over $400</h3>
-          <p class="coupon__text">Applied to the flat-rate price you approve before work starts.</p>
           <a class="coupon__link" href="#book">Book a repair</a>
         </li>
         <li class="coupon">
           <span class="coupon__stamp reveal-stamp">Sample offer</span>
-          <span class="coupon__scissors" aria-hidden="true">&#9986;</span>
           <!-- PLACEHOLDER -->
           <p class="coupon__amt">Free</p>
           <h3 class="coupon__title">Second opinion on a replacement quote</h3>
-          <p class="coupon__text">Already have a quote for a new system? We'll look at your current one and give you our honest take.</p>
           <a class="coupon__link" href="#book">Ask for a second opinion</a>
         </li>
       </ul>
@@ -392,26 +389,25 @@
   <section class="section reviews" aria-labelledby="reviews-title">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">From the neighborhood</p>
-        <h2 id="reviews-title" class="section-title">What homeowners say</h2>
+        <h2 id="reviews-title" class="section-title">Sample reviews</h2>
       </div>
       <ul class="review-list">
         <li class="review">
           <p class="review__label">Sample review</p>
           <!-- PLACEHOLDER -->
-          <blockquote class="review__quote"><p>The technician explained what was wrong in plain terms and showed me the price before starting. Easy to schedule, and the house is cool again.</p></blockquote>
+          <blockquote class="review__quote"><p>Booking was quick, and the technician arrived in the window we picked. The AC has run fine since.</p></blockquote>
           <p class="review__who">Sample customer, Arlington</p>
         </li>
         <li class="review">
           <p class="review__label">Sample review</p>
           <!-- PLACEHOLDER -->
-          <blockquote class="review__quote"><p>Our fall heating tune-up was thorough, and we got a clear list of everything that was checked. Friendly and tidy.</p></blockquote>
+          <blockquote class="review__quote"><p>Our fall heating tune-up was easy to schedule, and we got a written list of what was checked.</p></blockquote>
           <p class="review__who">Sample customer, Mansfield</p>
         </li>
         <li class="review">
           <p class="review__label">Sample review</p>
           <!-- PLACEHOLDER -->
-          <blockquote class="review__quote"><p>We asked for a second opinion on a replacement quote. They walked us through repair versus replace with no pressure at all.</p></blockquote>
+          <blockquote class="review__quote"><p>We wanted a second look before replacing our system. The visit helped us decide, and we were glad we asked.</p></blockquote>
           <p class="review__who">Sample customer, Bedford</p>
         </li>
       </ul>
@@ -421,36 +417,38 @@
   <!-- ============ AREA + BOOK ============ -->
   <section class="book" id="book" aria-labelledby="book-title">
     <div class="container book__grid">
-      <div class="book__intro" id="area">
-        <p class="eyebrow eyebrow--light">Book a visit</p>
+      <div class="book__intro">
         <h2 id="book-title" class="section-title section-title--light">Schedule same-day AC repair</h2>
         <p class="book__lede">Fill out the form or call <a href="tel:+18175550165">(817) 555-0165</a>. Same-day AC repair available <span class="sample">(Sample)</span>.</p>
 
-        <h3 class="area__title">Service area</h3>
+        <h3 class="area__title" id="area">Service area</h3>
         <!-- PLACEHOLDER -->
-        <ul class="cities">
-          <li>Arlington</li>
-          <li>Grand Prairie</li>
-          <li>Mansfield</li>
-          <li>Kennedale</li>
-          <li>Euless</li>
-          <li>Bedford</li>
-          <li>Hurst</li>
-        </ul>
-        <p class="area__note">Based in Arlington, between Dallas and Fort Worth. Grand Prairie, Mansfield and Kennedale border Arlington; Euless, Bedford and Hurst are about 10 miles north.</p>
+        <dl class="area">
+          <div class="area__group">
+            <dt>Home base</dt>
+            <dd><ul class="cities"><li class="cities__home">Arlington</li></ul></dd>
+          </div>
+          <div class="area__group">
+            <dt>Bordering Arlington</dt>
+            <dd><ul class="cities"><li>Grand Prairie</li><li>Mansfield</li><li>Kennedale</li></ul></dd>
+          </div>
+          <div class="area__group">
+            <dt>About 10 miles north</dt>
+            <dd><ul class="cities"><li>Euless</li><li>Bedford</li><li>Hurst</li></ul></dd>
+          </div>
+        </dl>
+        <p class="area__note">Arlington is in Tarrant County, between Dallas and Fort Worth.</p>
 
-        <figure class="area__photo">
-          <img src="../assets/img/house-split-level-dusk-02-800.webp"
-               srcset="../assets/img/house-split-level-dusk-02-800.webp 800w, ../assets/img/house-split-level-dusk-02-1600.webp 1600w"
-               sizes="(min-width: 960px) 560px, 100vw"
-               width="800" height="1068" loading="lazy"
-               alt="Split-level suburban house with a lawn under a teal evening sky">
-        </figure>
+        <div class="book__call">
+          <p class="book__call-label">Rather talk to someone? 24/7 emergency line <span class="sample">(Sample)</span></p>
+          <a class="book__call-num" href="tel:+18175550165">(817) 555-0165</a>
+        </div>
+
       </div>
 
       <div class="form-card">
         <h3 class="form-card__title">Request a visit</h3>
-        <p class="form-card__sub">All fields help us arrive ready. This is a preview form.</p>
+        <p class="form-card__sub">Only name and phone are required.</p>
         <!-- reCAPTCHA v3 placeholder: load https://www.google.com/recaptcha/api.js?render=SITE_KEY and add the token before submit at launch -->
         <form class="form" id="book-form" action="#" method="post" novalidate>
           <div class="field">
@@ -498,7 +496,7 @@
               <select id="f-age" name="system_age">
                 <option value="">Choose one</option>
                 <option>Under 5 years</option>
-                <option>5–10 years</option>
+                <option>5–9 years</option>
                 <option>10–15 years</option>
                 <option>Over 15 years</option>
                 <option>Not sure</option>
@@ -554,9 +552,11 @@
       <p class="footer__small">Regulated by The Texas Department of Licensing and Regulation, P.O. Box 12157, Austin, Texas 78711, 1-800-803-9202, 512-463-6599, www.tdlr.texas.gov</p>
     </div>
   </div>
-  <div class="container footer__base">
-    <p>Photos are royalty-free stock. <a href="../credits.html">See photo credits.</a></p>
-    <p>Design preview by Premier Code Inc.</p>
+  <div class="container">
+    <div class="footer__base">
+      <p>Photos are royalty-free stock. <a href="../credits.html">See photo credits.</a></p>
+      <p>Design preview by Premier Code Inc.</p>
+    </div>
   </div>
 </footer>
 

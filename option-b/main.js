@@ -21,13 +21,9 @@
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.2 });
 
     var vh = window.innerHeight || document.documentElement.clientHeight;
-    var stampIndex = 0;
     targets.forEach(function (el) {
       /* Only arm elements that start below the first screen; anything visible on load is never hidden. */
       if (el.getBoundingClientRect().top < vh) { return; }
-      if (el.classList.contains("seal")) {
-        el.style.transitionDelay = (stampIndex++ % 5) * 60 + "ms";
-      }
       el.classList.add("is-armed");
       io.observe(el);
     });

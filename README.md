@@ -13,9 +13,9 @@ reviews) is a labeled sample. Nothing on the page is functional and the forms se
 
 | Option | Concept | Look first at |
 |---|---|---|
-| [Option A](https://hvac.premiercodeinc.com/option-a/) | **Cool relief.** Icy blues and frosted glass. A drawn thermostat dial winds from 100° down to 72° as you scroll, and the hero cools from amber heat to frost. | The hero dial as you scroll, then the repair-or-replace age gauge. |
-| [Option B](https://hvac.premiercodeinc.com/option-b/) | **Hometown service pro.** Bold red and navy, built to make the phone ring: sticky call and booking buttons, trust seals, clip-and-mention coupon cards. | The header and hero on a phone, then the coupon cards. |
-| [Option C](https://hvac.premiercodeinc.com/option-c/) | **Comfort living.** Editorial and calm: lifestyle photography, warm neutrals with a terracotta accent, serif type, a printed-menu club and specials. | The hero, the numbered services index and the club menu. |
+| [Option A](https://hvac.premiercodeinc.com/option-a/) | **Cool relief.** Slate, rust and buff taken from the kestrel itself. A drawn thermostat dial winds the indoor reading from 88° with the AC out down to 72° as you scroll, and the hero cools from rust to slate. | The hero dial as you scroll, then the repair-or-replace age gauge. |
+| [Option B](https://hvac.premiercodeinc.com/option-b/) | **Hometown service pro.** Bold red and navy, built to make the phone ring: sticky call and booking buttons, a plain trust strip (license, 24/7 line, warranty), a Comfort Club comparison table and clip-and-mention coupon cards. | The header and hero on a phone, then the trust strip and the coupon cards. |
+| [Option C](https://hvac.premiercodeinc.com/option-c/) | **Comfort living.** Calm and editorial in spruce and white: a living room paired with the outdoor unit that cools it, a DFW 100°F calendar strip, a repair-or-replace age chart and a printed-style price list. | The headline and photo pair, then the calendar strip and the age chart. |
 
 Switch between them with the Option A / B / C control at the bottom-left of every page.
 Photo credits: https://hvac.premiercodeinc.com/credits.html
@@ -30,13 +30,13 @@ confirm it before launch.
 | Company name | Kestrel Comfort Air (fictional) | All options, everywhere |
 | Phone | (817) 555-0165 (reserved fictional number) | Header, hero, booking section, footer (A, B, C) |
 | Email | hello@example.com | Footer (A, C) and footer contact (B) |
-| TDLR ACR contractor license | TACLA00000000C (sample) | Footer (A, B, C); trust seal (B). Texas requires the real number on advertising (16 TAC §75.71(h)) |
+| TDLR ACR contractor license | TACLA00000000C (sample) | Footer (A, B, C); trust strip (B). Texas requires the real number on advertising (16 TAC §75.71(h)) |
 | Same-day AC repair claim and cut-off | "Same-day AC repair available" | Hero (A, B, C); AC repair service (A, B, C) |
-| 24/7 emergency line, and whether a person answers | "24/7 emergency line" | Hero (A, C); booking section (A, C); header and seal (B) |
-| Scheduled hours | Mon–Sat, 7 a.m.–7 p.m. | Booking section (A, C); hero (B) |
+| 24/7 emergency line, and whether a person answers | "24/7 emergency line" | Hero (A, C); booking section (A, C); header and trust strip (B) |
+| Scheduled hours | Mon–Sat, 7 a.m.–7 p.m. | Hero and booking section (A, B, C) |
 | Flat-rate pricing policy | "You approve the price before work starts" | Hero (A, B); services (A, C) |
-| Licensed and insured, licensed technicians | Claimed | Booking credentials (A); trust seal (B) |
-| Repair warranty terms | 1-year parts and labor on repairs, see written warranty | AC repair service (A, B) |
+| Licensed and insured, licensed technicians | Claimed | Booking credentials (A); trust strip (B) |
+| Repair warranty terms | 1-year parts and labor on repairs, see written warranty | AC repair service (A); trust strip (B) |
 | "Compare repair vs. replacement quote" service | Offered | Repair-or-replace guide (A, B, C) |
 | Membership club name, tiers, prices and benefits | Kestrel Comfort Club: $12 / $21 / $33 per month | Club section (A, B, C) |
 | Financing lender and wording | "Financing available for qualified buyers…" (no terms) | Financing band (A, B, C). Any rate, term or payment amount needs Reg Z disclosures |

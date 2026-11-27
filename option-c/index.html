@@ -1,20 +1,21 @@
 <!doctype html>
 <!--
-  Pitch note (Option C, "Comfort living"): an editorial, magazine-paced homepage that sells how the
-  home feels (cool, quiet, rested) rather than the machinery, while keeping same-day AC repair urgent.
-  Look first at the hero headline and its two CTAs, then the printed-menu treatment of the Comfort Club
-  tiers and seasonal specials, and the single DFW-heat pull quote.
+  Pitch note (Option C, "Comfort living"): a calm, editorial homepage in spruce and white that pairs the
+  room you want with the machine that keeps it that way, and keeps same-day AC repair and the phone up front.
+  Look first at the headline and the living-room and outdoor-unit photo pair, then the DFW 100°F calendar strip and the
+  repair-or-replace age chart: they show facts that apply only to North Texas homes.
 -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Kestrel Comfort Air | Same-day AC repair in Arlington, TX (design preview)</title>
-  <meta name="description" content="Design preview for a fictional Arlington, TX heating and air company. AC out? Same-day service, tune-ups, a comfort club and a simple booking form. All details are samples.">
+  <title>Same-day AC repair in Arlington, TX | Kestrel (design preview)</title>
+  <meta name="description" content="Design preview for a fictional Arlington, TX heating and air company: same-day AC repair, tune-ups and the Kestrel Comfort Club. All details are samples.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231E4B4E'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..800;1,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -30,12 +31,12 @@
       <a class="wordmark" href="#top">Kestrel Comfort Air</a>
       <nav class="header-nav" aria-label="Sections">
         <a href="#services">Services</a>
+        <a href="#repair-or-replace">Repair or replace</a>
         <a href="#club">Comfort Club</a>
-        <a href="#specials">Specials</a>
         <a href="#book">Book</a>
       </nav>
       <div class="header-actions">
-        <!-- PLACEHOLDER --><a class="header-phone" href="tel:+18175550165"><span class="hide-sm">(817) 555-0165</span><span class="show-sm">Call</span></a>
+        <!-- PLACEHOLDER --><a class="header-phone" href="tel:+18175550165"><span class="phone-label hide-sm">24/7 emergency line (Sample)</span> <span class="phone-num hide-sm">(817) 555-0165</span><span class="show-sm">Call<span class="vh"> (817) 555-0165</span></span></a>
         <a class="btn btn-solid btn-sm" href="#book"><span class="hide-sm">Schedule same-day AC repair</span><span class="show-sm">Book</span></a>
       </div>
     </div>
@@ -44,53 +45,61 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="kicker"><span class="folio">No. 01</span> Heating &amp; air, Arlington</p>
-          <h1 id="hero-title">AC out? <em><span class="nowrap">Same-day</span> service</em>, comfort restored.</h1>
-          <p class="lede">Heating and air repair, replacement and upkeep for homes around Arlington. Tell us what’s wrong and we’ll get the cool air back, calmly.</p>
-          <div class="cta-row">
-            <a class="btn btn-solid" href="#book">Schedule same-day AC repair</a>
-            <!-- PLACEHOLDER --><a class="btn btn-line" href="tel:+18175550165">Call (817) 555-0165</a>
+      <div class="wrap">
+        <h1 id="hero-title">AC out? <span class="nowrap">Same-day</span> service from Mansfield to&nbsp;Hurst</h1>
+        <div class="hero-grid">
+          <figure class="hero-figure">
+            <div class="frame frame-hero">
+              <img src="../assets/img/living-room-sunlit-sage-01-1600.webp"
+                   srcset="../assets/img/living-room-sunlit-sage-01-800.webp 800w, ../assets/img/living-room-sunlit-sage-01-1600.webp 1600w, ../assets/img/living-room-sunlit-sage-01-2400.webp 2400w"
+                   sizes="(min-width: 960px) 58vw, 100vw"
+                   width="1600" height="1067" fetchpriority="high"
+                   alt="Bright living room with a green velvet sofa, wood chest and sunlit rug">
+            </div>
+            <figcaption><span class="cap-mark">Fig. 1</span> A sunlit living room. Stock photo.</figcaption>
+          </figure>
+          <div class="hero-copy">
+            <p class="lede">Heating and air repair, replacement and tune-ups for homes in Arlington and six nearby Tarrant County cities. Call the emergency line, or book a visit below.</p>
+            <div class="cta-row">
+              <a class="btn btn-solid" href="#book">Schedule same-day AC repair</a>
+              <!-- PLACEHOLDER --><a class="btn btn-line" href="tel:+18175550165">Call (817) 555-0165</a>
+            </div>
+            <ul class="hero-notes">
+              <!-- PLACEHOLDER --><li class="note-hot">Same-day AC repair available <span class="tag">Sample</span></li>
+              <!-- PLACEHOLDER --><li>24/7 emergency line <span class="tag">Sample</span></li>
+              <!-- PLACEHOLDER --><li>Scheduled visits Mon–Sat, <span class="nowrap">7 a.m.–7 p.m. <span class="tag">Sample</span></span></li>
+            </ul>
+            <div class="frame frame-inset">
+              <img src="../assets/img/condenser-backyard-fence-01-1600.webp"
+                   srcset="../assets/img/condenser-backyard-fence-01-800.webp 800w, ../assets/img/condenser-backyard-fence-01-1600.webp 1600w, ../assets/img/condenser-backyard-fence-01-2400.webp 2400w"
+                   sizes="(min-width: 960px) 36vw, 100vw"
+                   width="1600" height="1067"
+                   alt="Outdoor air conditioning unit on a concrete patio beside a house with a fenced backyard lawn">
+            </div>
           </div>
-          <ul class="hero-notes">
-            <!-- PLACEHOLDER --><li>Same-day AC repair available <span class="tag">Sample</span></li>
-            <!-- PLACEHOLDER --><li>24/7 emergency line <span class="tag">Sample</span></li>
-          </ul>
         </div>
-        <figure class="hero-figure">
-          <div class="frame frame-hero" data-parallax>
-            <img src="../assets/img/living-room-sunlit-sage-01-1600.webp"
-                 srcset="../assets/img/living-room-sunlit-sage-01-800.webp 800w, ../assets/img/living-room-sunlit-sage-01-1600.webp 1600w, ../assets/img/living-room-sunlit-sage-01-2400.webp 2400w"
-                 sizes="(min-width: 960px) 50vw, 100vw"
-                 width="1600" height="1067" fetchpriority="high"
-                 alt="Bright living room with a green velvet sofa, wood chest and sunlit rug">
-          </div>
-          <figcaption><span class="cap-mark">Fig. 1</span> Late-afternoon light, still air, a room at an even temperature.</figcaption>
-        </figure>
       </div>
     </section>
 
-    <!-- 02 Services -->
+    <!-- Services -->
     <section class="section services" id="services" aria-labelledby="services-title">
       <div class="wrap services-grid">
         <header class="section-head">
-          <p class="folio-lg" aria-hidden="true">02</p>
-          <h2 id="services-title">What we look after</h2>
-          <p class="section-dek">Eight quiet ways a home stays comfortable, from a same-day repair to the air you breathe.</p>
-          <figure class="services-figure reveal">
-            <div class="frame frame-4x3">
-              <img src="../assets/img/bedroom-white-lamp-02-800.webp"
-                   srcset="../assets/img/bedroom-white-lamp-02-800.webp 800w, ../assets/img/bedroom-white-lamp-02-1600.webp 1600w"
+          <h2 id="services-title">What we fix, replace and maintain</h2>
+          <p class="section-dek">Eight services for home heating and cooling.</p>
+          <figure class="services-figure">
+            <div class="frame frame-portrait">
+              <img src="../assets/img/vent-wall-mint-02-800.webp"
+                   srcset="../assets/img/vent-wall-mint-02-800.webp 800w, ../assets/img/vent-wall-mint-02-1600.webp 1600w"
                    sizes="(min-width: 960px) 30vw, 100vw"
-                   width="800" height="533" loading="lazy"
-                   alt="Cozy bedroom corner with layered pillows, a knit throw and a lit bedside lamp">
+                   width="800" height="1200" loading="lazy"
+                   alt="White louvered air vent on a soft green wall">
             </div>
-            <figcaption><span class="cap-mark">Fig. 2</span> A bedroom that stays cool through the night.</figcaption>
+            <figcaption><span class="cap-mark">Fig. 2</span> A louvered return-air grille. Stock photo.</figcaption>
           </figure>
         </header>
-        <ol class="service-index">
-          <li>
+        <ul class="service-list">
+          <li class="svc-lead">
             <h3>AC repair</h3>
             <!-- PLACEHOLDER --><p>Same-day AC repair <span class="nowrap">available <span class="tag">Sample</span>.</span> Flat-rate pricing: you approve the price before work <span class="nowrap">starts <span class="tag">Sample</span>.</span></p>
           </li>
@@ -104,7 +113,7 @@
           </li>
           <li>
             <h3>Heat pumps and ductless mini-splits</h3>
-            <p>An air-source heat pump can deliver up to three times more heat energy than the electricity it uses. Mini-splits suit rooms and homes without ductwork. <span class="src">ENERGY STAR · DOE</span></p>
+            <p>An air-source heat pump can deliver up to three times more heat energy than the electricity it uses. Mini-splits suit rooms and homes without ductwork. <span class="src">ENERGY STAR, DOE</span></p>
           </li>
           <li>
             <h3>Spring and fall tune-ups</h3>
@@ -115,51 +124,82 @@
             <p>In a typical house, about 20 to 30 percent of the air moving through the ducts is lost to leaks, holes and poor connections. <span class="src">ENERGY STAR</span></p>
           </li>
           <li>
-            <h3>Indoor air quality <span class="h3-sub">filtration, UV, humidity control</span></h3>
+            <h3>Indoor air quality <span class="h3-sub">Filtration, UV, humidity control</span></h3>
             <p>EPA recommends keeping indoor humidity below 60 percent, ideally 30 to 50 percent. <span class="src">EPA</span></p>
           </li>
           <li>
             <h3>Smart thermostats</h3>
             <p>ENERGY STAR certified smart thermostats save about 8% on heating and cooling bills on average, roughly $50 a year. <span class="src">ENERGY STAR</span></p>
           </li>
-        </ol>
+        </ul>
       </div>
     </section>
 
-    <!-- Climate pull quote -->
+    <!-- DFW heat -->
     <section class="climate" aria-labelledby="climate-title">
-      <div class="wrap climate-inner">
-        <h2 id="climate-title" class="eyebrow">A note on North Texas summers</h2>
-        <blockquote class="pull">
-          <p>Dallas-Fort Worth averages about <span class="pull-num">20&nbsp;days</span> of 100°F heat a year.</p>
-        </blockquote>
-        <p class="pull-cite">National Weather Service, 1991–2020 normals. Indoors, it should feel like none of them.</p>
+      <div class="wrap">
+        <h2 id="climate-title" class="climate-title">Dallas-Fort Worth averages about 20 days of 100°F heat a year</h2>
+        <div class="heat-cal reveal" aria-hidden="true">
+          <div class="cal-marks">
+            <span class="cal-mark cal-mark-start">Jul 1</span>
+            <span class="cal-mark cal-mark-end">Aug 27</span>
+          </div>
+          <div class="cal-track">
+            <span class="cal-month">Jun</span><span class="cal-month">Jul</span><span class="cal-month">Aug</span><span class="cal-month">Sep</span>
+            <span class="cal-window"><span><span class="hide-sm">Usual </span>100°F stretch</span></span>
+          </div>
+        </div>
+        <div class="climate-facts">
+          <p>Triple-digit heat typically arrives around July 1, and the average last 100° day is August 27.</p>
+          <p>In 2026, DFW logged 52 days of 100°F heat, including a record 15 in September. The record is 71 days, set in 2011.</p>
+          <p class="climate-cdc">The CDC calls air conditioning the strongest protective factor against heat-related illness. If your AC quits in July, <a class="text-link" href="tel:+18175550165">call (817) 555-0165<span class="arrow" aria-hidden="true">&nbsp;→</span></a></p>
+        </div>
+        <p class="fine">Sources: National Weather Service Fort Worth (1991–2020 normals, DFW 100° day records); CDC Environmental Public Health Tracking.</p>
       </div>
     </section>
 
-    <!-- 03 Repair or replace -->
+    <!-- Repair or replace -->
     <section class="section decide" id="repair-or-replace" aria-labelledby="decide-title">
       <div class="wrap">
-        <header class="section-head section-head-wide">
-          <p class="folio-lg" aria-hidden="true">03</p>
-          <div>
-            <h2 id="decide-title">Repair or replace? A short guide.</h2>
-            <p class="section-dek">Age and how the house feels tell you most of what you need to know.</p>
-          </div>
+        <header class="decide-head">
+          <h2 id="decide-title">Repair or replace?</h2>
+          <p class="section-dek">Start with the age of the system. These are the ranges ENERGY STAR and InterNACHI publish.</p>
         </header>
+
+        <div class="age-chart">
+          <div class="age-row">
+            <h3 class="age-name">Central AC or heat pump</h3>
+            <div class="age-bar" aria-hidden="true" style="--cut: 10; --life-a: 10; --life-b: 15;">
+              <span class="age-life"><span class="age-life-text">Typical life 10–15 yrs</span></span>
+              <span class="age-repair">Repair</span>
+              <span class="age-replace">Consider replacing</span>
+            </div>
+            <p class="age-text">ENERGY STAR suggests considering replacement past about 10 years. Typical life is about 10 to 15 years.</p>
+          </div>
+          <div class="age-row">
+            <h3 class="age-name">Gas furnace</h3>
+            <div class="age-bar age-bar-end" aria-hidden="true" style="--cut: 15; --life-a: 15; --life-b: 25;">
+              <span class="age-life"><span class="age-life-text">Typical life 15–25 yrs</span></span>
+              <span class="age-repair">Repair</span>
+              <span class="age-replace">Consider replacing</span>
+            </div>
+            <p class="age-text">ENERGY STAR suggests considering replacement past about 15 years. Typical life is about 15 to 25 years.</p>
+          </div>
+          <div class="age-axis" aria-hidden="true">
+            <span style="--at: 0">0</span><span class="axis-minor" style="--at: 5">5</span><span style="--at: 10">10</span><span style="--at: 15">15</span><span class="axis-minor" style="--at: 20">20</span><span style="--at: 25">25 years</span>
+          </div>
+        </div>
+
         <div class="decide-cols">
           <article class="decide-col">
-            <p class="decide-label">i.</p>
             <h3>Repair usually makes sense</h3>
             <p>Your AC or heat pump is under about 10 years old, your furnace under about 15, and repairs are rare.</p>
           </article>
-          <article class="decide-col">
-            <p class="decide-label">ii.</p>
+          <article class="decide-col decide-col-mid">
             <h3>Compare both</h3>
             <!-- PLACEHOLDER --><p>Somewhere in between? Get a flat-rate repair price and a replacement quote, then compare them side by side. <span class="tag">Sample service</span></p>
           </article>
           <article class="decide-col">
-            <p class="decide-label">iii.</p>
             <h3>Consider replacing</h3>
             <p>Past those ages, with frequent repairs, rising bills, rooms too hot or too cold, or humidity problems, ENERGY STAR says consider replacing.</p>
           </article>
@@ -168,149 +208,119 @@
       </div>
     </section>
 
-    <!-- 04 Comfort club -->
+    <!-- Comfort club -->
     <section class="section club" id="club" aria-labelledby="club-title">
       <div class="wrap club-grid">
-        <figure class="club-figure reveal">
-          <div class="frame frame-tall">
-            <img src="../assets/img/bedroom-olive-linen-01-800.webp"
-                 srcset="../assets/img/bedroom-olive-linen-01-800.webp 800w, ../assets/img/bedroom-olive-linen-01-1600.webp 1600w"
-                 sizes="(min-width: 960px) 34vw, 100vw"
-                 width="800" height="1200" loading="lazy"
-                 alt="Neatly made bed with olive pillows and a rust throw in a softly lit bedroom">
-          </div>
-          <figcaption><span class="cap-mark">Fig. 3</span> Linen, low light and a steady seventy-something.</figcaption>
-        </figure>
         <div class="club-copy">
           <header class="section-head">
-            <p class="folio-lg" aria-hidden="true">04</p>
-            <!-- PLACEHOLDER --><h2 id="club-title">The Kestrel Comfort Club <span class="tag">Sample</span></h2>
-            <p class="section-dek">Per system, billed monthly. Pick the level of care that suits your home.</p>
+            <!-- PLACEHOLDER --><h2 id="club-title">Kestrel Comfort Club <span class="tag">Sample</span></h2>
+            <p class="section-dek">Per system, billed monthly. Every level includes the spring AC and fall heating tune-up.</p>
           </header>
           <div class="menu">
             <article class="menu-item">
-              <h3 class="menu-line"><span class="menu-name">Essential</span><span class="leader" aria-hidden="true"></span><!-- PLACEHOLDER --><span class="menu-price">$12/mo <span class="tag">Sample</span></span></h3>
+              <h3 class="menu-line"><span class="menu-name">Essential</span> <span class="leader" aria-hidden="true"></span><!-- PLACEHOLDER --><span class="menu-price">$12/mo <span class="tag">Sample</span></span></h3>
               <p class="menu-desc">Spring AC and fall heating tune-up · priority scheduling · 10% off repairs</p>
             </article>
             <article class="menu-item">
-              <h3 class="menu-line"><span class="menu-name">Plus</span><span class="leader" aria-hidden="true"></span><!-- PLACEHOLDER --><span class="menu-price">$21/mo <span class="tag">Sample</span></span></h3>
+              <h3 class="menu-line"><span class="menu-name">Plus</span> <span class="leader" aria-hidden="true"></span><!-- PLACEHOLDER --><span class="menu-price">$21/mo <span class="tag">Sample</span></span></h3>
               <p class="menu-desc">Everything in Essential · 15% off repairs · no after-hours fee on the emergency line · filter reminders</p>
             </article>
             <article class="menu-item">
-              <h3 class="menu-line"><span class="menu-name">Total Comfort</span><span class="leader" aria-hidden="true"></span><!-- PLACEHOLDER --><span class="menu-price">$33/mo <span class="tag">Sample</span></span></h3>
+              <h3 class="menu-line"><span class="menu-name">Total Comfort</span> <span class="leader" aria-hidden="true"></span><!-- PLACEHOLDER --><span class="menu-price">$33/mo <span class="tag">Sample</span></span></h3>
               <p class="menu-desc">Everything in Plus · 20% off repairs · one filter delivery each season · duct and airflow check every year</p>
             </article>
           </div>
-          <a class="text-link" href="#book">Ask about the Comfort Club when you book</a>
+          <p class="link-line"><a class="text-link" href="#book">Ask about the Comfort Club when you book<span class="arrow" aria-hidden="true">&nbsp;→</span></a></p>
         </div>
       </div>
     </section>
 
-    <!-- 05 Financing -->
+    <!-- Financing -->
     <section class="financing" aria-labelledby="financing-title">
       <div class="wrap financing-inner">
-        <p class="folio-sm" aria-hidden="true">05</p>
         <h2 id="financing-title" class="financing-title">Financing</h2>
         <div class="financing-body">
           <!-- PLACEHOLDER --><p class="financing-text">Financing available for qualified buyers. Ask about current offers. Subject to credit approval. (Sample)</p>
-          <a class="text-link financing-link" href="#book">Ask about financing when you book</a>
+          <p class="link-line"><a class="text-link financing-link" href="#book">Ask about financing<span class="arrow" aria-hidden="true">&nbsp;→</span></a></p>
         </div>
       </div>
     </section>
 
-    <!-- 06 Seasonal specials -->
+    <!-- Seasonal specials -->
     <section class="section specials" id="specials" aria-labelledby="specials-title">
       <div class="wrap">
         <div class="specials-card">
           <header class="specials-head">
-            <p class="folio-lg" aria-hidden="true">06</p>
-            <h2 id="specials-title">This season’s specials</h2>
+            <h2 id="specials-title">Seasonal specials</h2>
             <p class="section-dek">Mention one when you call or book.</p>
           </header>
           <div class="specials-list">
             <article class="special">
               <p class="tag">Sample offer</p>
               <!-- PLACEHOLDER --><h3><span class="special-fig">$74</span> AC tune-up</h3>
-              <p>A spring check of the cooling system, before the heat arrives.</p>
+              <p>ENERGY STAR recommends checking the cooling system in the spring.</p>
             </article>
             <article class="special">
               <p class="tag">Sample offer</p>
-              <!-- PLACEHOLDER --><h3><span class="special-fig">$60 off</span> any repair over $400</h3>
-              <p>Applied to the flat-rate price you approve before work starts.</p>
+              <!-- PLACEHOLDER --><h3><span class="special-fig">$60 off</span> any repair over&nbsp;$400</h3>
             </article>
             <article class="special">
               <p class="tag">Sample offer</p>
               <!-- PLACEHOLDER --><h3><span class="special-fig">Free</span> second opinion on a replacement quote</h3>
-              <p>Already have a quote? We’ll take a second look.</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 07 Reviews -->
+    <!-- Reviews -->
     <section class="section reviews" aria-labelledby="reviews-title">
       <div class="wrap">
-        <header class="section-head section-head-stack">
-          <p class="folio-lg" aria-hidden="true">07</p>
-          <h2 id="reviews-title">From homes nearby</h2>
-        </header>
+        <h2 id="reviews-title" class="reviews-title">Sample reviews from Mansfield, Bedford and Euless</h2>
         <div class="review-cols">
           <!-- PLACEHOLDER -->
           <figure class="review">
             <p class="tag">Sample review</p>
-            <blockquote><p>“The house was cool again by dinner. Our technician explained everything before starting.”</p></blockquote>
+            <blockquote><p>“Booking took a few minutes, and the technician answered all of our questions.”</p></blockquote>
             <figcaption>Sample customer, Mansfield</figcaption>
           </figure>
           <figure class="review">
             <p class="tag">Sample review</p>
-            <blockquote><p>“Easy to book and tidy work. The upstairs bedroom finally feels like the rest of the house.”</p></blockquote>
+            <blockquote><p>“Our upstairs bedroom ran hot for years. Now it feels like the rest of the house.”</p></blockquote>
             <figcaption>Sample customer, Bedford</figcaption>
           </figure>
           <figure class="review">
             <p class="tag">Sample review</p>
-            <blockquote><p>“We joined the comfort club after a spring tune-up. The reminders are handy and scheduling is simple.”</p></blockquote>
+            <blockquote><p>“We joined the Comfort Club after a spring tune-up. The filter reminders are handy.”</p></blockquote>
             <figcaption>Sample customer, Euless</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Image band -->
-    <figure class="band wrap reveal">
-      <div class="band-frame">
-        <img src="../assets/img/living-room-cream-03-1600.webp"
-             srcset="../assets/img/living-room-cream-03-800.webp 800w, ../assets/img/living-room-cream-03-1600.webp 1600w, ../assets/img/living-room-cream-03-2400.webp 2400w"
-             sizes="(min-width: 1500px) 1400px, 100vw"
-             width="1600" height="1067" loading="lazy"
-             alt="Bright living room with a cream sofa, armchair and tall windows">
-      </div>
-      <figcaption><span class="cap-mark">Fig. 4</span> Tall windows, soft light and a room that stays easy to be in.</figcaption>
-    </figure>
-
-    <!-- 08 Service area + booking -->
+    <!-- Service area + booking -->
     <section class="section book" id="book" aria-labelledby="book-title">
       <div class="wrap book-grid">
         <div class="book-intro">
-          <p class="folio-lg" aria-hidden="true">08</p>
-          <h2 id="book-title">Let’s get your home comfortable again.</h2>
-          <p class="section-dek">Tell us a little about your system and when you’re home. We’ll call to confirm a time.</p>
+          <h2 id="book-title">Book a visit</h2>
+          <p class="section-dek">Tell us about your system and when you’re home.</p>
           <div class="area">
-            <h3>Where we work: seven cities in Tarrant County</h3>
+            <h3>Service area: seven cities in Tarrant County</h3>
             <ul class="city-list">
               <li>Arlington</li><li>Grand Prairie</li><li>Mansfield</li><li>Kennedale</li><li>Euless</li><li>Bedford</li><li>Hurst</li>
             </ul>
             <p class="fine">Grand Prairie, Mansfield and Kennedale border Arlington. Euless, Bedford and Hurst are about 10 miles north.</p>
           </div>
           <dl class="hours">
-            <!-- PLACEHOLDER --><div><dt>Emergency line</dt><dd>24/7 <span class="tag">Sample</span></dd></div>
+            <!-- PLACEHOLDER --><div class="hours-hot"><dt>Emergency line</dt><dd>24/7 <span class="tag">Sample</span></dd></div>
             <!-- PLACEHOLDER --><div><dt>Scheduled visits</dt><dd>Mon–Sat, 7 a.m.–7 p.m. <span class="tag">Sample</span></dd></div>
             <!-- PLACEHOLDER --><div><dt>Phone</dt><dd><a href="tel:+18175550165">(817) 555-0165</a></dd></div>
           </dl>
         </div>
 
         <!-- reCAPTCHA v3 placeholder: load https://www.google.com/recaptcha/api.js?render=SITE_KEY and add the token before submit at launch -->
-        <form class="book-form" action="#" method="post" novalidate>
+        <form class="book-form" action="#" method="post" novalidate aria-labelledby="form-title">
+          <h3 id="form-title" class="form-title">Request a visit</h3>
           <div class="field-row">
             <div class="field">
               <label for="f-name">Name <span class="req" aria-hidden="true">(required)</span></label>
@@ -349,7 +359,7 @@
               <label for="f-age">Approximate system age</label>
               <select id="f-age" name="system_age">
                 <option>Under 5 years</option>
-                <option>5–10 years</option>
+                <option>5–9 years</option>
                 <option>10–15 years</option>
                 <option>Over 15 years</option>
                 <option selected>Not sure</option>
@@ -372,7 +382,7 @@
             <input id="f-company-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
           </div>
 
-          <button class="btn btn-solid btn-block" type="submit">Request my visit</button>
+          <button class="btn btn-solid btn-block" type="submit">Schedule same-day AC repair</button>
           <p class="form-note">Preview form. Nothing is sent.</p>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>

@@ -1,30 +1,31 @@
 <!doctype html>
 <!--
-  PITCH NOTE (Option A, "Cool relief"): the page opens in 100-degree DFW heat and, as the visitor scrolls,
-  a drawn thermostat dial winds down from 100 to 72 while the hero shifts from sun-baked amber to icy frost,
-  so the site itself feels like walking out of the heat into a cool house.
-  Look first at: the hero dial and the header temperature readout as you scroll the first screen.
+  PITCH NOTE (Option A, "Cool relief"): the page opens on a house with the AC out, and as the visitor scrolls,
+  a drawn thermostat dial winds the indoor reading down from 88° to 72° while the hero cools from kestrel rust to wing slate,
+  so the site itself feels like the moment the air comes back on.
+  Look first at: the hero dial as you scroll the first screen.
 -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Kestrel Comfort Air | Same-day AC repair in Arlington, TX (Design preview)</title>
-  <meta name="description" content="Design preview for a fictional HVAC company: same-day AC repair, heating, heat pumps and tune-ups for Arlington, Grand Prairie, Mansfield, Kennedale, Euless, Bedford and Hurst. All details are samples.">
-  <meta name="theme-color" content="#06131f">
+  <title>Same-day AC repair in Arlington, TX | Kestrel (design preview)</title>
+  <meta name="description" content="Design preview for a fictional HVAC company: same-day AC repair, heating and tune-ups in Arlington, TX and six nearby cities. All details are samples.">
+  <meta name="theme-color" content="#22313c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ad4a1f'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="../assets/img/heat-thermometer-sand-01-1600.webp" imagesrcset="../assets/img/heat-thermometer-sand-01-800.webp 800w, ../assets/img/heat-thermometer-sand-01-1600.webp 1600w, ../assets/img/heat-thermometer-sand-01-2400.webp 2400w" imagesizes="100vw">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/img/texture-frost-window-01-1600.webp" imagesrcset="../assets/img/texture-frost-window-01-800.webp 800w, ../assets/img/texture-frost-window-01-1600.webp 1600w, ../assets/img/texture-frost-window-01-2400.webp 2400w" imagesizes="100vw">
   <link rel="stylesheet" href="styles.css">
   <script>
-    /* Only opt into the warm-to-cool scroll story when motion is welcome. Without JS or with reduced motion the page stays in its static cool state. */
+    /* Only opt into the AC-out-to-cool scroll story when motion is welcome. Without JS or with reduced motion the page stays in its static cool state. */
     (function () {
       var d = document.documentElement;
       d.classList.add('js');
       if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        d.classList.add('thermo', 'reveal');
+        d.classList.add('thermo');
         d.style.setProperty('--heat', '1');
       }
     })();
@@ -45,12 +46,6 @@
         <span class="wordmark__sub">Comfort Air</span>
       </a>
 
-      <div class="readout" aria-hidden="true">
-        <span class="readout__dot"></span>
-        <span class="readout__label">Inside</span>
-        <span class="readout__temp"><span data-temp>72</span>°</span>
-      </div>
-
       <div class="site-header__actions">
         <!-- PLACEHOLDER -->
         <a class="header-phone" href="tel:+18175550165">
@@ -58,7 +53,7 @@
           <span class="header-phone__text">(817) 555-0165</span>
           <span class="header-phone__short">Call</span>
         </a>
-        <a class="btn btn--frost btn--sm header-book" href="#book">
+        <a class="btn btn--rust btn--sm header-book" href="#book">
           <span class="header-book__long">Schedule same-day AC repair</span>
           <span class="header-book__short">Book</span>
         </a>
@@ -67,19 +62,15 @@
   </header>
 
   <main id="main">
-    <!-- ============ 1. HERO ============ -->
+    <!-- ============ HERO ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero__media" aria-hidden="true">
-        <img class="hero__img hero__img--cool" src="../assets/img/texture-frost-window-01-1600.webp"
+        <img class="hero__img" src="../assets/img/texture-frost-window-01-1600.webp"
              srcset="../assets/img/texture-frost-window-01-800.webp 800w, ../assets/img/texture-frost-window-01-1600.webp 1600w, ../assets/img/texture-frost-window-01-2400.webp 2400w"
-             sizes="100vw" width="1600" height="2133" alt="" fetchpriority="low">
-        <img class="hero__img hero__img--warm" src="../assets/img/heat-thermometer-sand-01-1600.webp"
-             srcset="../assets/img/heat-thermometer-sand-01-800.webp 800w, ../assets/img/heat-thermometer-sand-01-1600.webp 1600w, ../assets/img/heat-thermometer-sand-01-2400.webp 2400w"
-             sizes="100vw" width="1600" height="1132" alt="" fetchpriority="high">
-        <div class="hero__tint hero__tint--warm"></div>
+             sizes="100vw" width="1600" height="2133" alt="" fetchpriority="high">
         <div class="hero__tint hero__tint--cool"></div>
+        <div class="hero__tint hero__tint--warm"></div>
         <div class="hero__scrim"></div>
-        <div class="hero__grain"></div>
       </div>
 
       <div class="container hero__inner">
@@ -87,112 +78,87 @@
           <div class="mini-dial" aria-hidden="true">
             <svg class="mini-dial__svg" viewBox="0 0 400 400" focusable="false">
               <path class="mini-dial__track" d="M103.83 296.17 A136 136 0 1 1 296.17 296.17" pathLength="100"/>
-              <path class="mini-dial__arc" d="M103.83 296.17 A136 136 0 1 1 296.17 296.17" pathLength="100" stroke="url(#arcGrad)"/>
+              <path class="mini-dial__arc" d="M103.83 296.17 A136 136 0 1 1 296.17 296.17" pathLength="100"/>
               <g class="mini-dial__needle"><circle cx="200" cy="64" r="26"/></g>
             </svg>
             <span class="mini-dial__text"><span class="mini-dial__k">Inside</span><span class="mini-dial__temp"><span data-temp>72</span>°</span></span>
-            <span class="mini-dial__mode">Cooling to 72°</span>
+            <span class="mini-dial__mode" data-mode>Cooling to 72°</span>
           </div>
-          <p class="eyebrow eyebrow--dark hero__eyebrow">Heating &amp; air · <span class="hide-sm">Based in </span>Arlington, TX</p>
+          <p class="hero__where">Heating and air conditioning<span class="hide-sm"> · Based in Arlington, TX</span></p>
           <h1 class="hero__title" id="hero-title">
             <span class="hero__line hero__line--hot">AC out?</span>
-            <span class="hero__line hero__line--cool">Same-day service.</span>
+            <span class="hero__line">Same-day service</span>
           </h1>
           <!-- PLACEHOLDER -->
-          <p class="sample-chip sample-chip--dark"><span class="sample-chip__dot" aria-hidden="true"></span>Same-day AC repair available <span class="sample-tag">Sample</span></p>
+          <p class="hero__claim">Same-day AC repair available <span class="sample-tag">Sample</span></p>
           <p class="hero__lede">Residential heating and air conditioning repair, replacement and maintenance. <!-- PLACEHOLDER -->Flat-rate pricing: you approve the price before work starts <span class="sample-inline">(Sample)</span>.</p>
           <div class="hero__ctas">
-            <a class="btn btn--frost btn--lg" href="#book">Schedule same-day AC repair
+            <a class="btn btn--light btn--lg" href="#book">Schedule same-day AC repair
               <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <!-- PLACEHOLDER -->
-            <a class="btn btn--ghost btn--lg" href="tel:+18175550165">Call (817) 555-0165</a>
+            <a class="btn btn--line btn--lg" href="tel:+18175550165">Call (817) 555-0165</a>
           </div>
           <!-- PLACEHOLDER -->
           <ul class="hero__facts">
             <li>24/7 emergency line <span class="sample-inline">(Sample)</span></li>
-            <li>Licensed and insured <span class="sample-inline">(Sample)</span></li>
+            <li>Scheduled visits Mon–Sat, 7 a.m.–7 p.m. <span class="sample-inline">(Sample)</span></li>
           </ul>
+          <p class="hero__heat">Outside: Dallas-Fort Worth averages about 20 days of 100°F heat a year. <span class="source">Source: National Weather Service</span></p>
         </div>
 
         <figure class="dial-wrap">
           <div class="dial" aria-hidden="true">
-            <div class="dial__glow"></div>
             <svg class="dial__svg" viewBox="0 0 400 400" focusable="false">
-              <defs>
-                <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#8fdcff"/>
-                  <stop offset=".45" stop-color="#d9f3ff"/>
-                  <stop offset=".75" stop-color="#ffc061"/>
-                  <stop offset="1" stop-color="#ff7a2f"/>
-                </linearGradient>
-                <radialGradient id="faceGrad" cx=".5" cy=".38" r=".7">
-                  <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
-                  <stop offset=".6" stop-color="#ffffff" stop-opacity=".06"/>
-                  <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
-                </radialGradient>
-              </defs>
               <circle class="dial__bezel" cx="200" cy="200" r="197"/>
-              <circle class="dial__face" cx="200" cy="200" r="122" fill="url(#faceGrad)"/>
+              <circle class="dial__face" cx="200" cy="200" r="122"/>
               <g class="dial__ticks">
-                <line class="tick tick--major" x1="95.3" y1="304.7" x2="82.6" y2="317.4"/>
-                <line class="tick" x1="79.1" y1="295.3" x2="71.2" y2="301.5"/>
-                <line class="tick" x1="68.7" y1="280.5" x2="60.2" y2="285.7"/>
-                <line class="tick" x1="60.1" y1="264.5" x2="51.1" y2="268.7"/>
-                <line class="tick" x1="53.5" y1="247.6" x2="44.0" y2="250.7"/>
-                <line class="tick tick--major" x1="54.8" y1="228.9" x2="37.2" y2="232.4"/>
-                <line class="tick" x1="46.5" y1="212.1" x2="36.5" y2="212.9"/>
-                <line class="tick" x1="46.1" y1="194.0" x2="36.1" y2="193.6"/>
-                <line class="tick" x1="47.9" y1="175.9" x2="38.0" y2="174.3"/>
-                <line class="tick" x1="51.8" y1="158.2" x2="42.2" y2="155.5"/>
-                <line class="tick tick--major" x1="63.3" y1="143.4" x2="46.6" y2="136.5"/>
-                <line class="tick" x1="65.6" y1="124.8" x2="56.9" y2="119.9"/>
-                <line class="tick" x1="75.4" y1="109.5" x2="67.3" y2="103.6"/>
-                <line class="tick" x1="86.9" y1="95.5" x2="79.6" y2="88.7"/>
-                <line class="tick" x1="100.0" y1="82.9" x2="93.5" y2="75.3"/>
-                <line class="tick tick--major" x1="117.8" y1="76.9" x2="107.8" y2="62.0"/>
-                <line class="tick" x1="130.1" y1="62.8" x2="125.5" y2="53.9"/>
-                <line class="tick" x1="146.7" y1="55.5" x2="143.2" y2="46.1"/>
-                <line class="tick" x1="164.0" y1="50.3" x2="161.7" y2="40.5"/>
-                <line class="tick" x1="181.9" y1="47.1" x2="180.7" y2="37.1"/>
-                <line class="tick tick--major" x1="200.0" y1="52.0" x2="200.0" y2="34.0"/>
-                <line class="tick" x1="218.1" y1="47.1" x2="219.3" y2="37.1"/>
-                <line class="tick" x1="236.0" y1="50.3" x2="238.3" y2="40.5"/>
-                <line class="tick" x1="253.3" y1="55.5" x2="256.8" y2="46.1"/>
-                <line class="tick" x1="269.9" y1="62.8" x2="274.5" y2="53.9"/>
-                <line class="tick tick--major" x1="282.2" y1="76.9" x2="292.2" y2="62.0"/>
-                <line class="tick" x1="300.0" y1="82.9" x2="306.5" y2="75.3"/>
-                <line class="tick" x1="313.1" y1="95.5" x2="320.4" y2="88.7"/>
-                <line class="tick" x1="324.6" y1="109.5" x2="332.7" y2="103.6"/>
-                <line class="tick" x1="334.4" y1="124.8" x2="343.1" y2="119.9"/>
-                <line class="tick tick--major" x1="336.7" y1="143.4" x2="353.4" y2="136.5"/>
-                <line class="tick" x1="348.2" y1="158.2" x2="357.8" y2="155.5"/>
-                <line class="tick" x1="352.1" y1="175.9" x2="362.0" y2="174.3"/>
-                <line class="tick" x1="353.9" y1="194.0" x2="363.9" y2="193.6"/>
-                <line class="tick" x1="353.5" y1="212.1" x2="363.5" y2="212.9"/>
-                <line class="tick tick--major" x1="345.2" y1="228.9" x2="362.8" y2="232.4"/>
-                <line class="tick" x1="346.5" y1="247.6" x2="356.0" y2="250.7"/>
-                <line class="tick" x1="339.9" y1="264.5" x2="348.9" y2="268.7"/>
-                <line class="tick" x1="331.3" y1="280.5" x2="339.8" y2="285.7"/>
-                <line class="tick" x1="320.9" y1="295.3" x2="328.8" y2="301.5"/>
-                <line class="tick tick--major" x1="304.7" y1="304.7" x2="317.4" y2="317.4"/>
-                <text class="tick-label" x="71.3" y="336">60</text>
-                <text class="tick-label" x="28" y="134.4">70</text>
-                <text class="tick-label" x="200.0" y="22.0">80</text>
-                <text class="tick-label" x="372" y="134.4">90</text>
-                <text class="tick-label" x="328.7" y="336">100</text>
+                <line class="tick tick--major" x1="102.4" y1="297.6" x2="86.9" y2="313.1"/>
+                <line class="tick" x1="81.9" y1="285.8" x2="73.8" y2="291.7"/>
+                <line class="tick" x1="69.9" y1="266.3" x2="61.0" y2="270.8"/>
+                <line class="tick" x1="61.1" y1="245.1" x2="51.6" y2="248.2"/>
+                <line class="tick" x1="55.8" y1="222.8" x2="45.9" y2="224.4"/>
+                <line class="tick tick--major" x1="62.0" y1="200.0" x2="40.0" y2="200.0"/>
+                <line class="tick" x1="55.8" y1="177.2" x2="45.9" y2="175.6"/>
+                <line class="tick" x1="61.1" y1="154.9" x2="51.6" y2="151.8"/>
+                <line class="tick" x1="69.9" y1="133.7" x2="61.0" y2="129.2"/>
+                <line class="tick" x1="81.9" y1="114.2" x2="73.8" y2="108.3"/>
+                <line class="tick tick--major" x1="102.4" y1="102.4" x2="86.9" y2="86.9"/>
+                <line class="tick" x1="114.2" y1="81.9" x2="108.3" y2="73.8"/>
+                <line class="tick" x1="133.7" y1="69.9" x2="129.2" y2="61.0"/>
+                <line class="tick" x1="154.9" y1="61.1" x2="151.8" y2="51.6"/>
+                <line class="tick" x1="177.2" y1="55.8" x2="175.6" y2="45.9"/>
+                <line class="tick tick--major" x1="200.0" y1="62.0" x2="200.0" y2="40.0"/>
+                <line class="tick" x1="222.8" y1="55.8" x2="224.4" y2="45.9"/>
+                <line class="tick" x1="245.1" y1="61.1" x2="248.2" y2="51.6"/>
+                <line class="tick" x1="266.3" y1="69.9" x2="270.8" y2="61.0"/>
+                <line class="tick" x1="285.8" y1="81.9" x2="291.7" y2="73.8"/>
+                <line class="tick tick--major" x1="297.6" y1="102.4" x2="313.1" y2="86.9"/>
+                <line class="tick" x1="318.1" y1="114.2" x2="326.2" y2="108.3"/>
+                <line class="tick" x1="330.1" y1="133.7" x2="339.0" y2="129.2"/>
+                <line class="tick" x1="338.9" y1="154.9" x2="348.4" y2="151.8"/>
+                <line class="tick" x1="344.2" y1="177.2" x2="354.1" y2="175.6"/>
+                <line class="tick tick--major" x1="338.0" y1="200.0" x2="360.0" y2="200.0"/>
+                <line class="tick" x1="344.2" y1="222.8" x2="354.1" y2="224.4"/>
+                <line class="tick" x1="338.9" y1="245.1" x2="348.4" y2="248.2"/>
+                <line class="tick" x1="330.1" y1="266.3" x2="339.0" y2="270.8"/>
+                <line class="tick" x1="318.1" y1="285.8" x2="326.2" y2="291.7"/>
+                <line class="tick tick--major" x1="297.6" y1="297.6" x2="313.1" y2="313.1"/>
+                <text class="tick-label" x="72.7" y="332.3">60</text>
+                <text class="tick-label" x="72.7" y="77.7">70</text>
+                <text class="tick-label" x="327.3" y="77.7">80</text>
+                <text class="tick-label" x="327.3" y="332.3">90</text>
               </g>
               <path class="dial__track" d="M103.83 296.17 A136 136 0 1 1 296.17 296.17" pathLength="100"/>
-              <path class="dial__arc" d="M103.83 296.17 A136 136 0 1 1 296.17 296.17" pathLength="100" stroke="url(#arcGrad)"/>
+              <path class="dial__arc" d="M103.83 296.17 A136 136 0 1 1 296.17 296.17" pathLength="100"/>
               <g class="dial__needle">
-                <circle class="dial__knob-halo" cx="200" cy="64" r="15"/>
-                <circle class="dial__knob" cx="200" cy="64" r="8"/>
+                <circle class="dial__knob" cx="200" cy="64" r="9"/>
               </g>
             </svg>
             <div class="dial__readout">
               <span class="dial__label">Inside</span>
               <span class="dial__temp"><span data-temp>72</span><span class="dial__deg">°</span></span>
-              <span class="dial__mode"><svg class="icon icon--flake" viewBox="0 0 24 24" focusable="false"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Cooling to 72°</span>
+              <span class="dial__mode" data-mode>Cooling to 72°</span>
             </div>
           </div>
           <figcaption class="dial__caption">
@@ -203,117 +169,90 @@
         </figure>
       </div>
 
-      <p class="hero__cue" aria-hidden="true"><span>Scroll to cool down</span><span class="hero__cue-line"></span></p>
+      <div class="container hero__cue-wrap" aria-hidden="true">
+        <p class="hero__cue"><span>Scroll to cool down</span><span class="hero__cue-line"></span></p>
+      </div>
     </section>
 
-    <!-- ============ 2. SERVICES ============ -->
+    <!-- ============ SERVICES ============ -->
     <section class="services" id="services" aria-labelledby="services-title">
-      <div class="services__bg" aria-hidden="true">
-        <img src="../assets/img/texture-pool-water-02-1600.webp"
-             srcset="../assets/img/texture-pool-water-02-800.webp 800w, ../assets/img/texture-pool-water-02-1600.webp 1600w, ../assets/img/texture-pool-water-02-2400.webp 2400w"
-             sizes="100vw" width="1600" height="1200" alt="" loading="lazy">
-      </div>
       <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">01 · Services</p>
-          <h2 class="section-title" id="services-title">Every zone of home comfort, <span class="u-frost">handled.</span></h2>
-          <p class="section-lede">Eight services for heating and cooling at home, from a same-day AC fix to cleaner indoor air.</p>
+        <div class="section-head">
+          <h2 class="section-title" id="services-title">Eight services</h2>
+          <p class="section-lede">Repair, replacement and maintenance for home heating and cooling.</p>
         </div>
 
-        <ul class="bento" role="list">
-          <li class="tile tile--feature" data-area="repair" data-reveal>
-            <span class="tile__num">01</span>
-            <h3 class="tile__title">AC repair</h3>
+        <article class="feature" aria-labelledby="svc-repair">
+          <div class="feature__body">
+            <h3 class="feature__title" id="svc-repair">AC repair</h3>
             <!-- PLACEHOLDER -->
-            <p class="tile__text">Same-day AC repair available <span class="sample-inline">(Sample)</span>. Licensed technicians <span class="sample-inline">(Sample)</span> give you a flat-rate price to approve before any work starts <span class="sample-inline">(Sample)</span>.</p>
+            <p class="feature__text">Same-day AC repair available <span class="sample-inline">(Sample)</span>. Licensed technicians <span class="sample-inline">(Sample)</span> give you a flat-rate price to approve before any work starts <span class="sample-inline">(Sample)</span>.</p>
             <!-- PLACEHOLDER -->
-            <p class="tile__note">1-year parts and labor warranty on repairs. See written warranty for details <span class="sample-inline">(Sample)</span>.</p>
-            <a class="tile__link" href="#book">Schedule same-day AC repair <span aria-hidden="true">→</span></a>
-            <svg class="tile__rings" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="72"/><circle cx="100" cy="100" r="48"/><circle cx="100" cy="100" r="24"/></svg>
-          </li>
+            <p class="feature__note">1-year parts and labor warranty on repairs. See written warranty for details <span class="sample-inline">(Sample)</span>.</p>
+            <a class="feature__link" href="#book">Schedule same-day AC repair <span aria-hidden="true">→</span></a>
+          </div>
+          <img class="feature__img" src="../assets/img/condenser-siding-wall-02-800.webp"
+               srcset="../assets/img/condenser-siding-wall-02-800.webp 800w, ../assets/img/condenser-siding-wall-02-1600.webp 1600w"
+               sizes="(min-width: 900px) 50vw, 100vw" width="800" height="533"
+               alt="Outdoor heat pump unit mounted on a bracket against cream vinyl siding" loading="lazy">
+        </article>
 
-          <li class="tile tile--media" data-area="install" data-reveal>
-            <img src="../assets/img/condenser-siding-wall-02-800.webp"
-                 srcset="../assets/img/condenser-siding-wall-02-800.webp 800w, ../assets/img/condenser-siding-wall-02-1600.webp 1600w"
-                 sizes="(min-width: 1100px) 640px, (min-width: 700px) 90vw, 100vw" width="800" height="533"
-                 alt="Outdoor heat pump unit mounted on a bracket against cream vinyl siding" loading="lazy">
-            <div class="tile__body">
-              <span class="tile__num">02</span>
-              <h3 class="tile__title">AC replacement and new system installation</h3>
-              <p class="tile__text">Since 2023, new split-system central ACs installed in Texas must be rated at least 14.3 SEER2 (13.8 SEER2 for 45,000 Btu/h and larger).</p>
-              <p class="source">Source: U.S. Department of Energy</p>
-            </div>
+        <ul class="svc-list" role="list">
+          <li class="svc">
+            <h3 class="svc__title">AC replacement and new system installation</h3>
+            <p class="svc__text">Since 2023, new split-system central ACs installed in Texas must be rated at least 14.3 SEER2 (13.8 SEER2 for 45,000 Btu/h and larger).</p>
+            <p class="source">Source: U.S. Department of Energy</p>
           </li>
-
-          <li class="tile" data-area="furnace" data-reveal>
-            <span class="tile__num">03</span>
-            <h3 class="tile__title">Furnace and heating repair</h3>
-            <p class="tile__text">Diagnosis and repair for furnaces and heating systems, so the house stays warm on cold nights too.</p>
-            <p class="tile__fact"><span class="tile__fact-k">Winter in DFW</span>Dallas-Fort Worth still averages about 29 freezing nights a year.</p>
+          <li class="svc">
+            <h3 class="svc__title">Furnace and heating repair</h3>
+            <p class="svc__text">Dallas-Fort Worth still averages about 29 freezing nights a year, so the furnace matters here too.</p>
             <p class="source">Source: National Weather Service</p>
           </li>
-
-          <li class="tile tile--media tile--tall" data-area="pump" data-reveal>
-            <img src="../assets/img/minisplit-isolated-02-800.webp" width="800" height="533"
+          <li class="svc svc--thumb">
+            <img class="svc__img svc__img--wide" src="../assets/img/minisplit-isolated-02-800.webp" width="800" height="533"
                  alt="White wall-mounted ductless air conditioner on a plain gray background" loading="lazy">
-            <div class="tile__body">
-              <span class="tile__num">04</span>
-              <h3 class="tile__title">Heat pumps and ductless mini-splits</h3>
-              <p class="tile__text">An air-source heat pump can deliver up to three times more heat energy than the electricity it uses. Ductless mini-splits suit rooms and homes without ductwork.</p>
-              <p class="source">Sources: ENERGY STAR; U.S. Department of Energy</p>
-            </div>
+            <h3 class="svc__title">Heat pumps and ductless mini-splits</h3>
+            <p class="svc__text">An air-source heat pump can deliver up to three times more heat energy than the electricity it uses. Ductless mini-splits suit rooms and homes without ductwork.</p>
+            <p class="source">Sources: ENERGY STAR; U.S. Department of Energy</p>
           </li>
-
-          <li class="tile" data-area="tune" data-reveal>
-            <span class="tile__num">05</span>
-            <h3 class="tile__title">Spring and fall tune-ups</h3>
-            <p class="tile__big tile__big--word" aria-hidden="true">Spring<br>+ fall</p>
-            <p class="tile__text">ENERGY STAR recommends checking the cooling system in the spring and the heating system in the fall.</p>
+          <li class="svc">
+            <h3 class="svc__title">Spring and fall tune-ups</h3>
+            <p class="svc__text">ENERGY STAR recommends checking the cooling system in the spring and the heating system in the fall.</p>
             <p class="source">Source: ENERGY STAR</p>
           </li>
-
-          <li class="tile tile--stat" data-area="duct" data-reveal>
-            <span class="tile__num">06</span>
-            <h3 class="tile__title">Ductwork repair and sealing</h3>
-            <p class="tile__big">20–30%</p>
-            <p class="tile__text">In a typical house, about 20 to 30 percent of the air moving through the ducts is lost to leaks, holes and poor connections.</p>
+          <li class="svc svc--stat">
+            <p class="svc__stat" aria-hidden="true">20–30%</p>
+            <h3 class="svc__title">Ductwork repair and sealing</h3>
+            <p class="svc__text">In a typical house, about 20 to 30 percent of the air moving through the ducts is lost to leaks, holes and poor connections.</p>
             <p class="source">Source: ENERGY STAR</p>
           </li>
-
-          <li class="tile tile--media tile--side" data-area="iaq" data-reveal>
-            <img src="../assets/img/vent-wall-mint-02-800.webp"
-                 srcset="../assets/img/vent-wall-mint-02-800.webp 800w, ../assets/img/vent-wall-mint-02-1600.webp 1600w"
-                 sizes="(min-width: 1100px) 300px, 100vw" width="800" height="1200"
-                 alt="White louvered air vent on a soft green wall" loading="lazy">
-            <div class="tile__body">
-              <span class="tile__num">07</span>
-              <h3 class="tile__title">Indoor air quality <span class="tile__sub">Filtration, UV, humidity control</span></h3>
-              <p class="tile__text">EPA suggests a filter rated at least MERV 13, or as high as your system can handle, and indoor humidity below 60 percent, ideally 30 to 50 percent. UV lights can help keep coils and drain pans clean.</p>
-              <p class="source">Source: U.S. EPA</p>
-            </div>
+          <li class="svc svc--thumb">
+            <img class="svc__img svc__img--round" src="../assets/img/vent-round-diffuser-03-800.webp"
+                 width="800" height="533"
+                 alt="Close-up of a round white ceiling air vent with concentric rings" loading="lazy">
+            <h3 class="svc__title">Indoor air quality <span class="svc__sub">Filtration, UV, humidity control</span></h3>
+            <p class="svc__text">EPA suggests a filter rated at least MERV 13, or as high as your system can handle. It recommends keeping indoor humidity below 60 percent, ideally 30 to 50 percent. UV lights can help keep coils and drain pans clean.</p>
+            <p class="source">Source: U.S. EPA</p>
           </li>
-          <li class="tile tile--stat" data-area="smart" data-reveal>
-            <span class="tile__num">08</span>
-            <h3 class="tile__title">Smart thermostats</h3>
-            <p class="tile__big"><span class="tile__big-pre">about</span>8%</p>
-            <p class="tile__text">ENERGY STAR certified smart thermostats save about 8% on heating and cooling bills on average, roughly $50 a year.</p>
+          <li class="svc svc--stat">
+            <p class="svc__stat" aria-hidden="true">About 8%</p>
+            <h3 class="svc__title">Smart thermostats</h3>
+            <p class="svc__text">ENERGY STAR certified smart thermostats save about 8% on heating and cooling bills on average, roughly $50 a year.</p>
             <p class="source">Source: ENERGY STAR</p>
           </li>
-
         </ul>
       </div>
     </section>
 
-    <!-- ============ 3. REPAIR OR REPLACE ============ -->
+    <!-- ============ REPAIR OR REPLACE ============ -->
     <section class="guide" id="repair-or-replace" aria-labelledby="guide-title">
       <div class="container">
-        <div class="guide__head" data-reveal>
-          <p class="eyebrow">02 · Repair or replace</p>
-          <h2 class="section-title" id="guide-title">Repair or replace? <span class="u-glacier">Start with the age.</span></h2>
-          <p class="section-lede">A simple read on where your system sits. Age is not the only factor, but it is the best place to begin.</p>
+        <div class="section-head">
+          <h2 class="section-title" id="guide-title">Repair or replace? Start with the age</h2>
+          <p class="section-lede">Age isn't the only factor, but it's the easiest place to begin.</p>
         </div>
 
-        <div class="gauge" data-reveal>
+        <div class="gauge">
           <div class="gauge__scale" aria-hidden="true">
             <span style="--at:0">0</span><span style="--at:5">5</span><span style="--at:10">10</span><span style="--at:15">15</span><span style="--at:20">20</span><span style="--at:25">25 yrs</span>
           </div>
@@ -337,48 +276,46 @@
             </div>
             <p class="gauge__note">ENERGY STAR suggests considering replacement past about <strong>15 years</strong>. Typical lifespan is about 15 to 25 years.</p>
           </div>
+
+          <ul class="gauge__key" role="list" aria-hidden="true">
+            <li><span class="gauge__swatch gauge__swatch--ok"></span>Repair usually makes sense</li>
+            <li><span class="gauge__swatch gauge__swatch--life"></span>Typical lifespan</li>
+          </ul>
         </div>
 
-        <ol class="verdicts" role="list">
-          <li class="verdict verdict--repair" data-reveal>
-            <span class="verdict__tag">Younger system</span>
+        <ul class="verdicts" role="list">
+          <li class="verdict verdict--repair">
+            <p class="verdict__tag">Younger system</p>
             <h3 class="verdict__title">Repair</h3>
             <p>AC or heat pump under about 10 years, furnace under about 15, and repairs are rare: repair usually makes sense.</p>
           </li>
-          <li class="verdict verdict--compare" data-reveal>
-            <span class="verdict__tag">In between</span>
+          <li class="verdict verdict--compare">
+            <p class="verdict__tag">In between</p>
             <h3 class="verdict__title">Compare</h3>
             <!-- PLACEHOLDER -->
             <p>Get a flat-rate repair price and a replacement quote, and compare them side by side <span class="sample-inline">(Sample service)</span>.</p>
           </li>
-          <li class="verdict verdict--replace" data-reveal>
-            <span class="verdict__tag">Older system</span>
+          <li class="verdict verdict--replace">
+            <p class="verdict__tag">Older system</p>
             <h3 class="verdict__title">Consider replacing</h3>
             <p>Past those ages, with frequent repairs, rising bills, uneven rooms or humidity problems: ENERGY STAR says consider replacing.</p>
           </li>
-        </ol>
+        </ul>
         <p class="source guide__source">Sources: ENERGY STAR (when to consider replacement); InterNACHI (typical equipment life expectancy).</p>
       </div>
     </section>
 
-    <!-- ============ 4. COMFORT CLUB ============ -->
+    <!-- ============ COMFORT CLUB ============ -->
     <section class="club" id="club" aria-labelledby="club-title">
-      <div class="club__bg" aria-hidden="true">
-        <img src="../assets/img/ductwork-spiral-skylight-02-1600.webp"
-             srcset="../assets/img/ductwork-spiral-skylight-02-800.webp 800w, ../assets/img/ductwork-spiral-skylight-02-1600.webp 1600w, ../assets/img/ductwork-spiral-skylight-02-2400.webp 2400w"
-             sizes="100vw" width="1600" height="1190" alt="" loading="lazy">
-      </div>
       <div class="container">
-        <div class="section-head section-head--center" data-reveal>
-          <p class="eyebrow eyebrow--dark">03 · Maintenance plan</p>
+        <div class="section-head">
           <!-- PLACEHOLDER -->
           <h2 class="section-title" id="club-title">Kestrel Comfort Club <span class="sample-tag sample-tag--lg">Sample</span></h2>
-          <p class="section-lede">Three set points for year-round comfort. Per system, billed monthly.</p>
+          <p class="section-lede">A maintenance plan, priced per system and billed monthly.</p>
         </div>
 
         <ul class="tiers" role="list">
-          <li class="tier" data-reveal>
-            <div class="tier__level" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+          <li class="tier">
             <h3 class="tier__name">Essential</h3>
             <!-- PLACEHOLDER -->
             <p class="tier__price"><span class="tier__amount">$12</span><span class="tier__per">/mo</span> <span class="sample-tag">Sample</span></p>
@@ -388,8 +325,7 @@
               <li>10% off repairs</li>
             </ul>
           </li>
-          <li class="tier tier--plus" data-reveal>
-            <div class="tier__level" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span></div>
+          <li class="tier">
             <h3 class="tier__name">Plus</h3>
             <!-- PLACEHOLDER -->
             <p class="tier__price"><span class="tier__amount">$21</span><span class="tier__per">/mo</span> <span class="sample-tag">Sample</span></p>
@@ -400,8 +336,7 @@
               <li>Filter reminders</li>
             </ul>
           </li>
-          <li class="tier" data-reveal>
-            <div class="tier__level" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span></div>
+          <li class="tier">
             <h3 class="tier__name">Total Comfort</h3>
             <!-- PLACEHOLDER -->
             <p class="tier__price"><span class="tier__amount">$33</span><span class="tier__per">/mo</span> <span class="sample-tag">Sample</span></p>
@@ -413,97 +348,82 @@
             </ul>
           </li>
         </ul>
-        <p class="club__cta" data-reveal><a class="btn btn--frost" href="#book">Ask about the Comfort Club</a></p>
+        <p class="club__cta"><a class="btn btn--slate" href="#book">Ask about the Comfort Club</a></p>
       </div>
     </section>
 
-    <!-- ============ 5. FINANCING ============ -->
+    <!-- ============ FINANCING ============ -->
     <section class="finance" aria-labelledby="finance-title">
-      <div class="container finance__inner" data-reveal>
-        <div class="finance__icon" aria-hidden="true"><span></span></div>
-        <h2 class="finance__title" id="finance-title">Financing</h2>
-        <!-- PLACEHOLDER -->
-        <p class="finance__text">Financing available for qualified buyers. Ask about current offers. Subject to credit approval. (Sample)</p>
-        <a class="btn btn--ghost finance__cta" href="#book">Ask about financing</a>
+      <div class="container">
+        <div class="finance__inner">
+          <h2 class="finance__title" id="finance-title">Financing</h2>
+          <!-- PLACEHOLDER -->
+          <p class="finance__text">Financing available for qualified buyers. Ask about current offers. Subject to credit approval. (Sample)</p>
+          <a class="text-link finance__cta" href="#book">Ask about financing <span aria-hidden="true">→</span></a>
+        </div>
       </div>
     </section>
 
-    <!-- ============ 6. SEASONAL SPECIALS ============ -->
+    <!-- ============ SEASONAL SPECIALS ============ -->
     <section class="specials" id="specials" aria-labelledby="specials-title">
-      <div class="container specials__grid">
-        <div class="specials__visual" aria-hidden="true">
-          <div class="frost-disc">
-            <div class="frost-disc__ticks"></div>
-            <div class="frost-disc__ring"></div>
-            <div class="frost-disc__core">
-              <span class="frost-disc__k">Set to</span>
-              <span class="frost-disc__v">Cool</span>
-              <svg class="frost-disc__flake" viewBox="0 0 24 24" focusable="false"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-          </div>
+      <div class="container specials__inner">
+        <div class="section-head">
+          <h2 class="section-title" id="specials-title">Seasonal specials <span class="sample-tag sample-tag--lg">Sample</span></h2>
         </div>
-
-        <div class="specials__content">
-          <div class="section-head" data-reveal>
-            <p class="eyebrow">04 · Seasonal specials</p>
-            <h2 class="section-title" id="specials-title">Cool offers <span class="u-glacier">for hot months.</span></h2>
-          </div>
-          <ul class="offers" role="list">
-            <li class="offer" data-reveal>
-              <span class="sample-tag">Sample offer</span>
-              <!-- PLACEHOLDER -->
-              <p class="offer__value">$74</p>
-              <h3 class="offer__title">AC tune-up</h3>
-            </li>
-            <li class="offer" data-reveal>
-              <span class="sample-tag">Sample offer</span>
-              <!-- PLACEHOLDER -->
-              <p class="offer__value">$60 off</p>
-              <h3 class="offer__title">Any repair over $400</h3>
-            </li>
-            <li class="offer" data-reveal>
-              <span class="sample-tag">Sample offer</span>
-              <!-- PLACEHOLDER -->
-              <p class="offer__value">Free</p>
-              <h3 class="offer__title">Second opinion on a replacement quote</h3>
-            </li>
-          </ul>
-          <p class="offers__cta" data-reveal><a class="text-link" href="#book">Mention an offer when you book <span aria-hidden="true">→</span></a></p>
-        </div>
+        <ul class="offers" role="list">
+          <li class="offer">
+            <!-- PLACEHOLDER -->
+            <p class="offer__value">$74</p>
+            <h3 class="offer__title">AC tune-up</h3>
+            <span class="sample-tag">Sample offer</span>
+          </li>
+          <li class="offer">
+            <!-- PLACEHOLDER -->
+            <p class="offer__value">$60 off</p>
+            <h3 class="offer__title">Any repair over $400</h3>
+            <span class="sample-tag">Sample offer</span>
+          </li>
+          <li class="offer">
+            <!-- PLACEHOLDER -->
+            <p class="offer__value">Free</p>
+            <h3 class="offer__title">Second opinion on a replacement quote</h3>
+            <span class="sample-tag">Sample offer</span>
+          </li>
+        </ul>
+        <p class="offers__cta"><a class="text-link" href="#book">Mention an offer when you book <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
-    <!-- ============ 7. REVIEWS ============ -->
+    <!-- ============ REVIEWS ============ -->
     <section class="reviews" id="reviews" aria-labelledby="reviews-title">
       <div class="container reviews__grid">
-        <figure class="reviews__photo" data-reveal>
+        <figure class="reviews__photo">
           <img src="../assets/img/living-room-vaulted-02-800.webp"
                srcset="../assets/img/living-room-vaulted-02-800.webp 800w, ../assets/img/living-room-vaulted-02-1600.webp 1600w"
                sizes="(min-width: 1000px) 460px, 100vw" width="800" height="1066"
                alt="Airy living room with a vaulted ceiling, plantation shutters and gray sofas" loading="lazy">
         </figure>
         <div class="reviews__content">
-          <div class="section-head" data-reveal>
-            <p class="eyebrow">05 · Reviews</p>
-            <h2 class="section-title" id="reviews-title">What a cool house <span class="u-glacier">sounds like.</span></h2>
+          <div class="section-head">
+            <h2 class="section-title" id="reviews-title">Sample reviews</h2>
           </div>
           <ul class="quotes" role="list">
             <!-- PLACEHOLDER -->
-            <li class="quote" data-reveal>
+            <li class="quote">
               <span class="sample-tag">Sample review</span>
-              <blockquote><p>The technician explained what was wrong and showed me the price before starting. Friendly, tidy and easy to talk to.</p></blockquote>
+              <blockquote><p>Booking took a couple of minutes, and the technician answered our questions about the old unit.</p></blockquote>
               <p class="quote__who">Sample customer, Mansfield</p>
             </li>
             <!-- PLACEHOLDER -->
-            <li class="quote" data-reveal>
+            <li class="quote">
               <span class="sample-tag">Sample review</span>
-              <blockquote><p>Easy to schedule, and they called ahead before arriving. Our upstairs finally feels comfortable.</p></blockquote>
+              <blockquote><p>Our upstairs bedrooms are comfortable again. We'd book them next time too.</p></blockquote>
               <p class="quote__who">Sample customer, Euless</p>
             </li>
             <!-- PLACEHOLDER -->
-            <li class="quote" data-reveal>
+            <li class="quote">
               <span class="sample-tag">Sample review</span>
-              <blockquote><p>Clear answers on whether to repair or replace our older unit. No pressure either way.</p></blockquote>
+              <blockquote><p>Straight answers on whether our older system was worth fixing, so we could decide for ourselves.</p></blockquote>
               <p class="quote__who">Sample customer, Bedford</p>
             </li>
           </ul>
@@ -511,18 +431,12 @@
       </div>
     </section>
 
-    <!-- ============ 8. SERVICE AREA + BOOK ============ -->
+    <!-- ============ SERVICE AREA + BOOK ============ -->
     <section class="book" id="book" aria-labelledby="book-title">
-      <div class="book__bg" aria-hidden="true">
-        <img src="../assets/img/texture-water-ripple-03-1600.webp"
-             srcset="../assets/img/texture-water-ripple-03-800.webp 800w, ../assets/img/texture-water-ripple-03-1600.webp 1600w, ../assets/img/texture-water-ripple-03-2400.webp 2400w"
-             sizes="100vw" width="1600" height="1068" alt="" loading="lazy">
-      </div>
       <div class="container book__grid">
-        <div class="book__intro" data-reveal>
-          <p class="eyebrow eyebrow--dark">06 · Book a visit</p>
-          <h2 class="section-title" id="book-title">Get your <span class="u-frost">cool</span> back.</h2>
-          <p class="section-lede">Tell us what is going on and when works for you.</p>
+        <div class="book__intro">
+          <h2 class="section-title" id="book-title">Book a visit</h2>
+          <p class="section-lede">Tell us what's going on and when works for you.</p>
 
           <div class="area">
             <h3 class="area__title">Service area</h3>
@@ -567,9 +481,9 @@
           </ul>
         </div>
 
-        <div class="form-panel" data-reveal>
+        <div class="form-panel">
           <h3 class="form-panel__title">Request a visit</h3>
-          <p class="form-panel__hint">Tell us a little about the system and we will take it from there.</p>
+          <p class="form-panel__hint">Share a few details about your system and we'll take it from there.</p>
           <!-- reCAPTCHA v3 placeholder: load https://www.google.com/recaptcha/api.js?render=SITE_KEY and add the token before submit at launch -->
           <form class="form" action="#" method="post" id="book-form" novalidate>
             <div class="field">
@@ -610,7 +524,7 @@
                 <label for="f-age">Approximate system age</label>
                 <select id="f-age" name="system_age">
                   <option>Under 5 years</option>
-                  <option>5–10 years</option>
+                  <option>5–9 years</option>
                   <option>10–15 years</option>
                   <option>Over 15 years</option>
                   <option selected>Not sure</option>
@@ -633,7 +547,7 @@
               <input id="f-company-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
             </div>
 
-            <button class="btn btn--ink btn--lg btn--block" type="submit">Schedule same-day AC repair</button>
+            <button class="btn btn--rust btn--lg btn--block" type="submit">Schedule same-day AC repair</button>
             <p class="form__note">Preview form. Nothing is sent.</p>
             <p class="form__status" role="status" aria-live="polite" id="form-status"></p>
           </form>
